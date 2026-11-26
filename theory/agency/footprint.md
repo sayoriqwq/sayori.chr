@@ -1,107 +1,82 @@
 ---
 title: Footprint
-description: 管好 agent 留在外面的东西：临时资源、发出的评论、改过的数据。起临时资源、交接或结束工作，或 user 问"外面现在留下了什么"时读
-assertion: agent 短暂，Footprint 持久，user 负责却不在场。所以不留下没人知道、没人管的东西：每个 Footprint 始终有负责人、有结局，user 对外部状态的认识与实际一致
+description: 管好任务结束后不该继续维持现状、且不会自动归位的外部占留与临时偏差。划分受控面确定性托管盘点与非受控面收口核销边界，或回答外面还留下了什么时读
+assertion: agent 短暂，外部状态持久，user 负责却不在场。Footprint 只覆盖不属于最终交付物、活过当前 Session 且不会自动归位的外部占留与临时偏差。受控面交由构造托管与收口确定性盘点兜底，非受控面以事前批准与 Task 记录挂账承接，清理边界归口至负责 Mate，以环境为唯一真源
 validity: confirmed
 ---
 # Footprint
 
 ## Premise
 
-人类工程师起了一个测试 pod，过几天还记得把它删掉。agent 做不到：Session 会结束，上下文随之消失，留在集群里的 pod、GitHub 上的评论、数据库里的备份表却还在
+人类工程师起了一个测试环境或临时改了配置，过几天还记得还原。agent 做不到：Session 会结束，上下文会压缩，留在外部世界的隔离副本、后台进程、临时资源或临时降权却不会自动消失
 
-这是 [Agency 领域的前提](index.md#premise)落在变化上：行动者走了，变化还在，负责的人不在场。Footprint 理论只规范变化留下之后的事：**不留下没人知道、没人管的东西**。它有两条不变式：
+这是 [Agency 领域的前提](index.md#premise)落在外部残余状态上：行动者走了，占留还在，负责的人不在场。同时还有一条同样重要的世界事实：环境是现状的唯一真源，见 [Validity 的 Source](../primitive/validity.md#source)，而语言模型调用工具具有概率性。依赖行动者对一切外部操作自觉手工登记，必然一边对高频隐式残留系统性漏报，一边在记录滞后于现实时制造幽灵账本
 
-- **有主**：每个 Footprint 都按 [Ownership](../primitive/ownership.md) 有负责人、有结局。行动者的寿命比 Footprint 短，所以责任必须能转交
-- **一致**：user 对外部状态的认识与实际一致。环境是唯一真源，登记只是缓存，见 [Validity 的 Source](../primitive/validity.md#source)。登记、核对环境、当场报告意外，都为守住这一条
+由此推出两条不变式：
 
-本页其余内容都从这两条推出。一个动作能不能做，见 [Approval 的 Gate](approval.md#gate)
+- **有主**：清理与核销边界归口至所属 [Task](../delivery/task.md) 与负责 Mate，遵循 [Ownership](../primitive/ownership.md)，每个 Footprint 最终都有明确结局
+- **一致**：能靠机器确定性掌控的边界一律以环境与运行时句柄为真源，不靠人工或模型手工账本伪造确定性。物理上无法自动扫描的外部世界诚实采取事前把关与显式备忘
 
-## Scope
+## Boundary
 
-Footprint 是为了做一件事而留在 agent 之外的变化，行动结束后它仍在，例如留下的分支与 worktree、集群里的 pod、GitHub 上的评论、数据库里的备份表。动作连带触发的变化同样算，例如推送触发的部署
+不采用易漏且易膨的类别清单或黑白名单，而是以一条纯存在性法则划出 Footprint 边界：
 
-拿不准时问一句：这个 Session 现在消失，这个变化会不会变成没人知道、没人管
+**任务交付或取消后，这个外部状态不该继续维持现状，但它自己也不会自动归位**
 
-行动按是否留下 Footprint 分两种：
+按这一法则，行动对外部世界产生的一切影响自然分流为四类，各自归位：
 
-| Action | Meaning | Ending |
+| 类别 | 结构特征 | 归属 |
 | --- | --- | --- |
-| Pure | 只在自己的 Session 里，不改外部系统，例如推理、读文件、Session 内的 todo | 随 Session 消失 |
-| Footprint | 在外面留下变化，这个变化就是 Footprint | 按本页有结局 |
+| 交付物 | 任务完成后本就该维持现状的成果，例如代码提交、文档、合并请求与按要求改写的外部配置 | 归属交付体系，由权威外部真源与[收口回执](../delivery/closeout.md#receipt)承载，不属 Footprint |
+| 动作事件 | 发生即定格、不存在归位概念的历史事实，例如发出的评论、通知与对外广播 | 动前归属 [Approval 的 Gate](approval.md#gate)，动后按需写入汇报，不属 Footprint |
+| 瞬时脚手架 | 会自行消散，或留着不影响任何后续环境与判断的临时媒介 | 无需跨会话追责，不属 Footprint |
+| Footprint | 交付或取消后不该继续维持现状、且不会自动归位的外部占留或临时状态偏差，含失败留下的半截脏状态 | 按本页管理 |
 
-写 [Logbook](../primitive/logbook.md) 不是 Footprint。Footprint 是做事带来的外部变化，Logbook 是把做事的内容留到外面，例如 Task 的当前记录、Decision Log 与登记本身。它们按 Logbook 维护，不登记，也不经 [Gate](approval.md#gate)。Pure 的结果要活过 Session，就写进 Logbook
+写 [Logbook](../primitive/logbook.md) 是将工作内容持久化，本身不是 Footprint
 
-发一条评论是在做事，不是记录，仍是 Footprint
+## Surfaces
 
-## Kinds
+确定哪些状态属于 Footprint 之后，用第二条完备二分的控制面法则决定治理机制：
 
-Kind 说明一个 Footprint 的寿命跟着什么走：
+**该状态是否落在受控边界内，即由协作运行时直接持有创建句柄，或落在可低成本确定性盘点的已知环境边界内**
 
-| Kind | Lifetime | Ending |
-| --- | --- | --- |
-| Intended | 跟着交付物，工作结束后仍要存在 | 交付时转交给 user |
-| Byproduct | 跟着所属工作作用域，分阶段级与 Task 级 | 阶段级随[工作收口](../delivery/closeout.md#levels)收回，Task 级随 Task 撤除收回 |
+| 控制面 | 覆盖范围 | 治理机制 | 保障性质 |
+| --- | --- | --- | --- |
+| 受控面 | 运行时直接创建的活体资源与进程，以及落在已知工作区或版本库边界内的隔离副本、临时分支、脏区与遗留产物 | 构造期自动持有句柄并实时探活，工作区遗留由收口期确定性局部盘点直接从环境发现并清退，严禁要求模型手工登记维持镜像账本 | 确定性 |
+| 非受控面 | 落在受控边界之外的一切外部系统，例如远端集群临时资源、数据库临时备份表、线上账号临时降权、第三方服务临时开关与远端失败半截状态 | 事前经 [Approval](approval.md#gate) 让 user 知情把关，同时随手记入所属 [Task](../delivery/task.md#information) 记录防止跨 Session 失忆，在收口时逐项核销 | 显式 best-effort |
 
-> 例：一次数据迁移，迁移本身是 Intended，迁移前做的备份表是 Byproduct。验证通过后，迁移交给 user，备份表删除
+只要行动者持有通用命令与界面操作能力，任何外围机制在物理上都无法对非受控面提供百分之百拦截或全网扫描。承认这一边界，把确定性投入真正可掌控的受控面，把非受控面留给事前批准与轻量跨会话备忘，避免以重型手工账本与动手前双步预登记拖慢主流程
 
-Byproduct 需要长期保留时，由 user 决定。它的寿命从此跟着交付物，按 Intended 转交
+> 例：隔离开发工作树与受管后台进程均落在受控面，清退时直接以版本库查询与句柄探活为准。为线上排查临时降权某个测试账号落在非受控面，经 user 批准后在 Task 记录记明待还原项，收口前核对恢复
 
-意外产生的变化没有目的，寿命无处归属，例如操作失败留下的半截状态、意料之外的连带触发。它直接破坏"一致"：agent 当场报告，按 Byproduct 登记，由 user 决定结局，并记一条 [Drift](../evolution/drift.md)
+## Unexpected
 
-## Lifecycle
+操作失败留下的半截外部状态，或超出范围与批准产生的错误改动，同样满足“不该维持现状且不会自动归位”，直接归入 Footprint
 
-```mermaid
-flowchart LR
-    R["产生与登记"] --> H["持有与转交"] --> E["结局"]
-```
-
-每一步分别见 [Register](#register)、[Hold](#hold) 与 [Ending](#ending)，[Audit](#audit) 贯穿全程
-
-## Register
-
-登记是 [Logbook](../primitive/logbook.md) 中的 Log：动手前写打算，完成后补结果，只追加。它记三类事件：
-
-- **产生**：动手前写明下面各项，完成后按环境实际补上做了什么
-- **转交**：负责人变更，随[交接](handoff.md)发生
-- **结局**：收回并核对了环境，或转交给了 user
-
-一条登记要能说清：
-
-- 落在哪里：仓库、集群、数据库、表
-- 实际创建、修改、停止或删除了什么
-- 为什么产生它
-- 依据哪一项批准，agent 自己选择的写明这一点
-- Kind，以及负责人
-- 什么时候、怎样结束
-
-已经有记录说清的内容，登记只写指向，例如一条分支上的代码改动由 Git 与 PR 说清。每个 Footprint 的当前状态从流水推出。登记的位置与格式属于 runtime
-
-## Hold
-
-Footprint 在产生时就已登记，所以 Session 无论正常结束还是中断，它负责的 Footprint 都能由他人接手
-
-- **换 Session**：随[交接](handoff.md#acceptance)转给接续的 Session
-- **Sailor 交回 Ticket**：未结束的 Footprint 逐项列出，经 [Return](handoff.md#return) 交给上层
-- **负责人中断**：由职责树的上层接手，只有打算、没有结果的条目对照环境核对
-- **user 查看**：各层负责的 Footprint 经 [Task](../delivery/task.md#information) 汇集到[状态入口](crew.md#visibility)
+这类意外直接破坏一致：agent 当场停止继续扩大影响，向 user 如实报告环境实际现状而非预期状态，记一条 [Drift](../evolution/drift.md)，再按其所在控制面归位或由 user 决定处置
 
 ## Ending
 
-Footprint 的结局就是 [Ownership 的 Ending](../primitive/ownership.md#ending)，按 Kind 落到两种情形：
+Footprint 的清理与核销边界收敛至所属 [Task](../delivery/task.md) 与负责 Mate，不维护跨节点的复杂逐项独立转交链：
 
-- **Byproduct 收回**：按登记逐项收回，再核对环境。收回就是删除，备份与归档同样要删，换个地方留着不算收回。收回动作仍按 [Gate](approval.md#gate) 处理，它记为原 Footprint 的结局，额外留下的变化才单独登记
-- **Intended 转交**：经 [Acceptance](../delivery/acceptance.md) 核对后，在交付时转交给 user，登记结局
+- **阶段级清理**：服务单次切片或阶段验证的临时占留，随[工作收口](../delivery/closeout.md#levels)清退，下层执行节点在交回前应先清理自身产生的临时占留或明示交由所属 Mate 收口时一并清退
+- **任务级清理**：服务整个 Task 的长期隔离副本与跨阶段临时状态，随 Task 撤除全部归零
 
-整体收口由 [Closeout](../delivery/closeout.md) 组织，结局写进它的回执
+无论受控面还是非受控面，一条 Footprint 只有两种真结局。清理失败或现场无法核实只说明核对尚未成功，绝不视作已有结局：
+
+- **已归位**：经环境核对确认已删除、已还原或已不存在，包括由 user 手动清除或自然到期消散。换个地方留备份不算归位
+- **已承接**：经 user 明确决定长期保留或接管，从此退出清理义务
+
+清理动作本身如触及共享环境或不可逆边界，仍按 [Approval 的 Gate](approval.md#gate) 核对
 
 ## Audit
 
-"一致"要求 user 任何时候都能从登记得到回答：
+一致要求 user 任何时候询问“外面现在留下了什么”都能得到基于现状的真实回答，由三部分现状汇总组成：
 
-- 外面现在有哪些 Footprint，各由谁负责，什么时候结束
-- 每个 Footprint 是谁做的，凭什么发生
+- 运行时当前仍存活的受管节点与托管进程
+- 工作区确定性盘点检出的隔离副本、未清理分支与范围外遗留
+- 所属 Task 记录中尚未核销的非受控面临时外债
 
-以环境为准：操作失败后，核对实际发生了什么，登记写真实状态，不写预期状态
+记录与环境不一致时，始终以环境实际为准，先按环境核实再更新记录
 
 [Agency](index.md)

@@ -72,7 +72,7 @@ Example 把规则落到一个具体场景上，让读者看到规则实际怎样
 - **位置**：紧跟在它说明的规则后面
 - **场景**：写具体的对象和动作，例如"在测试集群部署一个验证用的 pod"，读者能在自己的经历里认出它
 
-> 例：在测试集群部署一个验证用的 pod。它是 Byproduct，也留在共享环境，部署前需要批准
+> 例：在测试集群部署一个验证用的 pod。它属于非受控面 Footprint，也留在共享环境，部署前需要批准
 
 Example 优先取自真实经历。取自一条 [Drift](../evolution/drift.md) 时，在块末附上链接，读者能回到原始记录。这样理论里的规则能追溯到让它成立的经历，Drift 也有了被理论吸收的去处
 
@@ -106,7 +106,7 @@ Example 与 Drift 是两件事：Example 是正文里说明规则的场景，Dri
 - **标识**：小写与连字符，例如 `special-filenames.md`、`validity: candidate`
 - **建模的概念**：首字母大写，例如 Model、Footprint、Handoff
 
-leading word 是模型已经理解的紧凑词语，在全文中锚定同一个概念或行为。优先选现成的词，例如 Byproduct、Closeout
+leading word 是模型已经理解的紧凑词语，在全文中锚定同一个概念或行为。优先选现成的词，例如 Footprint、Closeout
 
 改标题时核对指向该锚点的链接
 
@@ -124,7 +124,7 @@ leading word 是模型已经理解的紧凑词语，在全文中锚定同一个�
 - **职责改变**：重审断言、description、上层路由、模块边界与相关引用
 - **新增层级**：新增目录、分类或条目前，按 [Organization 的 Hierarchy](organization.md#hierarchy) 确定它在哪一层
 
-追加式写作只用于日志类记录，例如 Decision Log、Drift 与 Footprint 登记。它们按时间追加，原条保持原样
+追加式写作只用于日志类记录，例如 Decision Log 与 Drift。它们按时间追加，原条保持原样
 
 阅读体验是检验标准：
 

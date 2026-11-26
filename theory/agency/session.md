@@ -28,8 +28,7 @@ Mate 负责一个 Task，可能持续几周。承载它的 Session 却很短暂�
 
 | Item | Home |
 | --- | --- |
-| 目标、进展、Pending | [Task](../delivery/task.md#information) |
-| Footprint 登记 | [Footprint](footprint.md#register) |
+| 目标、进展、Pending 与非受控面 Footprint 挂账 | [Task](../delivery/task.md#information) |
 | 决定与理由 | [Decision Log](../communication/decision.md#logbook) |
 | 当前状态快照 | [Crew 的状态入口](crew.md#visibility) |
 

@@ -25,6 +25,6 @@ validity: confirmed
 | [Mode](mode.md) | user 在场和离场时，agent 怎样取得判断、什么时候停下等待。开始一段工作、user 说要离开或回来，或缺少判断不知该停还是该继续时读 |
 | [Approval](approval.md) | 一个动作能直接做，还是要先问 user。准备 push、部署、改数据库、发 Issue，或接手别人的工作、情况有变时读 |
 | [Handoff](handoff.md) | 把工作交出去、接过来或交回去时，双方要交代和取得什么，以及语义确认与机制确定性两类接收方式。委派 Ticket、换 Session 接续、交回结果，或接手已中断工作时读 |
-| [Footprint](footprint.md) | 管好 agent 留在外面的东西：临时资源、发出的评论、改过的数据。起临时资源、交接或结束工作，或 user 问"外面现在留下了什么"时读 |
+| [Footprint](footprint.md) | 管好任务结束后不该继续维持现状、且不会自动归位的外部占留与临时偏差。划分受控面确定性托管盘点与非受控面收口核销边界，或回答外面还留下了什么时读 |
 
 [Theory](../index.md)

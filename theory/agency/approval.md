@@ -23,13 +23,13 @@ validity: confirmed
 
 完成工作所需的合理步骤包含在内，条件之外的部分另需批准。允许连接集群取日志，批准的是读取，修改资源需要另外批准
 
-工作内容的范围按 [Coverage](../delivery/coverage.md) 核对。user 的批准覆盖 Agreed。Implied 的工作内容是否在范围内，按 [Mode](mode.md)。Outside 按 Coverage 处置。其中产生的 Footprint 仍按 [Gate](#gate) 另行核对
+工作内容的范围按 [Coverage](../delivery/coverage.md) 核对。user 的批准覆盖 Agreed。Implied 的工作内容是否在范围内，按 [Mode](mode.md)。Outside 按 Coverage 处置。其中涉及对外变更的动作仍按 [Gate](#gate) 另行核对
 
 > 例："测过就 push"是带条件的批准：测试通过、改动范围没变，就可以推送。它跨 Session 有效
 
 ## Gate
 
-一个动作会在外面留下 [Footprint](footprint.md) 时，谁承担后果，谁来决定。动手前先预见它会留下什么，连带触发的也算进去，再回答两个问题：
+一个动作会在外部世界造成变化时，谁承担后果，谁来决定。动手前先预见它会带来什么外部后果，连带触发的部署或副作用也算进去，再回答两个问题：
 
 - **后果落在谁身上**：只留在 agent 自己负责的范围内，还是会落到 user、同事或共享的系统上
 - **能不能撤回**：做错了还能补救，还是撤回不了
@@ -38,9 +38,9 @@ validity: confirmed
 
 > 例：以下都由 user 决定
 >
-> - 在 GitHub 上评论、发 Issue：他人可见
+> - 在 GitHub 上评论、发 Issue：他人可见，发出即无法抹除
 > - 在测试集群部署 pod：留在共享环境
-> - 改数据库：触及数据，往往撤回不了
+> - 改数据库或临时调整生产账号权限：触及数据或线上状态，往往撤回不了
 > - `git reset --hard` 丢掉 user 未提交的改动：落在 user 身上，撤回不了
 >
 > 删掉 agent 自己刚建的草稿分支，后果只在自己范围内，agent 直接做
@@ -53,12 +53,12 @@ validity: confirmed
 
 执行前只核对一个问题：当前动作是否落在某项有效批准的范围内。对照上面四部分逐一核对，依据的是此刻的实际情况
 
-- **在范围内**：直接执行，产生的 Footprint 按[登记](footprint.md#register)记录
+- **在范围内**：直接执行，若动作留下 [Footprint](footprint.md) 则按其所在[控制面](footprint.md#surfaces)管理
 - **不在范围内**：停在草稿或待处理，向 user 说明缺的是哪一项判断。已批准的其他工作照常推进
 
-哪些 Footprint 需要批准，见 [Gate](#gate)。user 本来就想要的 Footprint，自然在范围内
+哪些对外动作需要批准，见 [Gate](#gate)。user 本来就明确要求的交付动作，自然在范围内
 
-> 例：推送到任务分支可能触发部署。部署是推送带出的 Footprint，同样要在批准范围内
+> 例：推送到任务分支可能触发部署。部署是推送带出的连带外部变化，同样要在批准范围内
 
 ## Transfer
 

@@ -21,7 +21,7 @@ validity: confirmed
 | --- | --- | --- |
 | [批准](../theory/agency/approval.md) | `confirmed` | 动作在批准范围内就直接执行，不在范围内就停在草稿，只把缺少的判断交给 user |
 | [职责树](../theory/agency/crew.md) | `confirmed` | user 是 Captain，对全部结果负责。每个 Workspace 独立承载一棵职责树，agent 负责组织与执行，user 只做判断，可以放心离开，回来时能可靠地接上 |
-| [Footprint](../theory/agency/footprint.md) | `confirmed` | agent 短暂，Footprint 持久，user 负责却不在场。所以不留下没人知道、没人管的东西：每个 Footprint 始终有负责人、有结局，user 对外部状态的认识与实际一致 |
+| [Footprint](../theory/agency/footprint.md) | `confirmed` | agent 短暂，外部状态持久，user 负责却不在场。Footprint 只覆盖不属于最终交付物、活过当前 Session 且不会自动归位的外部占留与临时偏差。受控面交由构造托管与收口确定性盘点兜底，非受控面以事前批准与 Task 记录挂账承接，清理边界归口至负责 Mate，以环境为唯一真源 |
 | [交接](../theory/agency/handoff.md) | `confirmed` | 任何时刻，一份职责恰好有一个负责人。交接以接收为准，区分语义确认接收与机制确定性接收两种等价方式，接收者从外部记录取得依据 |
 | [Agency](../theory/agency/index.md) | `confirmed` | agent 短暂，user 负责却不一定在场。本领域让职责、变化与判断都不因此丢失：职责始终有人负责，变化始终有结局，user 的判断不由 agent 代替 |
 | [协作模式](../theory/agency/mode.md) | `confirmed` | user 的判断不由 agent 代替。Mode 只决定判断什么时候取得：HITL 当场问，AFK 离场前问好，问不到的停下记入 Pending，AFK 期间只有 Implied 的工作内容由 Mate 选择 |
@@ -80,11 +80,11 @@ validity: confirmed
 
 | 模块 | 阶段 | 断言 |
 | --- | --- | --- |
-| [形态](../runtime/architecture.md) | `confirmed` | 协作协议独立于具体宿主运行，按宿主扩展能力在原生扩展与输出退化之间择优实现。系统沿八个抽象端口隔离核心协议与外部实现，协议语义优先翻译为强类型代数结构与生态原生抽象，按结构契约、测试、静态检查与内容逐层守卫不变量 |
+| [形态](../runtime/architecture.md) | `confirmed` | 协作协议独立于具体宿主运行，按宿主扩展能力在原生扩展与输出退化之间择优实现。系统沿清晰边界端口遵守依赖倒置隔离核心协议与外部实现，协议语义优先翻译为强类型代数结构与生态原生抽象，按结构契约、测试、静态检查与内容逐层守卫不变量 |
 | [消费](../runtime/consumer.md) | `confirmed` | 协作层与工作区基座采用正式化的单一共享分发，消费工作区仅保留薄适配与自身业务。每个工作区是独立的职责领域，规则按作用域从广到窄依次匹配归层，协作协议与工作区基座全机各仅一份 |
-| [委托](../runtime/delegation.md) | `confirmed` | 派活遵循先启就绪后落盘的后置提交点以实现机制确定性接收，交回、验收与结束分属三个独立事实，收口解耦为阶段收口与任务撤除两层，委托结束事件是退站的唯一门禁 |
+| [委托](../runtime/delegation.md) | `confirmed` | Task 与 Delegation 拆为两层并支持暂缓建档与自闭环，派活遵循先启就绪后落盘的后置提交点，交回、验收与结束分属独立事实，取消任务直接走任务撤除，退站由约定结束方签发委托结束或所属任务撤除并清零待决与托管活体共同放行 |
 | [Runtime](../runtime/index.md) | `confirmed` | 理论定义跨 runtime 恒成立的概念与主张，本目录定义 sayori 协作层的上游设计规范，sayori.run 严格按此落实。设计由 agent 提出候选，经 user 确认成为实现真源 |
-| [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同与依据，环境作为现状唯一真源。读写共享单一强类型正交代数契约与唯一确定性聚合核，记录、核对与批准各自沿边界独立成立 |
+| [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同、依据与非受控外债挂账，环境作为现状唯一真源。读写共享单一强类型正交代数契约与唯一确定性聚合核，记录、核对、批准与消息投递各自沿边界独立成立 |
 | [回路](../runtime/loop.md) | `confirmed` | 运行期 Drift 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Drift 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
 | [消息](../runtime/message.md) | `confirmed` | 跨通道输入统一附带结构化来源信封以保真出处，出处标记与批准核对各自按边界独立成立。行级意图标注让原话与意图对人和模型同等可见，向 user 提问并列决策点、选项与代价，默认保持中性 |
 | [Station](../runtime/station.md) | `confirmed` | 每个 Station 拥有固定作用域、单一承载会话与一行常驻焦点。Firstmate 经单一前台入口恢复或新建，重启恢复由协作层独占，/branch 专责选定讨论主题并与实施批准边界分离 |

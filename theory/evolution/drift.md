@@ -8,7 +8,7 @@ validity: confirmed
 
 ## Purpose
 
-Drift 记录一次偏差，连接实际经历与后续修订。偏差可以是失败、user 的纠正、未预期行为，以及意外产生的 [Footprint](../agency/footprint.md#kinds)。它是 [Logbook](../primitive/logbook.md#kinds) 的 Log，产生时就写，只追加
+Drift 记录一次偏差，连接实际经历与后续修订。偏差可以是失败、user 的纠正、未预期行为，以及意外产生的 [Footprint](../agency/footprint.md#unexpected)。它是 [Logbook](../primitive/logbook.md#kinds) 的 Log，产生时就写，只追加
 
 ## Content
 

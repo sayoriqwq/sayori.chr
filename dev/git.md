@@ -22,8 +22,8 @@ validity: confirmed
 
 在 Git 中严格守住 [Logbook](../theory/primitive/logbook.md) 与 [Footprint](../theory/agency/footprint.md) 的正交边界：
 
-- **产品仓**：承载代码、理论或公开分发包的正式交付载体。产品仓上的临时工作树与任务分支属于 Byproduct，对外推送、提审 PR 与发布跨越共享与公开边界，按 Intended Footprint 与 [Approval](../theory/agency/approval.md) 核对
-- **版本化记录宿主仓**：承载工作区合同、规格、回执与索引的过程记录载体。宿主仓本地提交归属 [Logbook](../theory/primitive/logbook.md) 持久化，独立于外部 Footprint 登记，服从 Mate 分权提交与差异审阅窗口
+- **产品仓**：承载代码、理论或公开分发包的正式交付载体。产品仓上的临时工作树与任务分支属于受控面 [Footprint](../theory/agency/footprint.md#surfaces)，收口时经确定性盘点清退。对外推送、提审 PR 与发布跨越共享与公开边界，按 [Approval](../theory/agency/approval.md#gate) 核对
+- **版本化记录宿主仓**：承载工作区合同、规格、回执与索引的过程记录载体。宿主仓本地提交归属 [Logbook](../theory/primitive/logbook.md) 持久化，不属外部 Footprint，服从 Mate 分权提交与差异审阅窗口
 
 ## Integration
 

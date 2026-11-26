@@ -38,7 +38,7 @@ validity: confirmed
 | [Mode](theory/agency/mode.md) | 判断何时取得：HITL 当场问，AFK 离场前问好，默认 HITL |
 | [Approval](theory/agency/approval.md) | 具体动作是否在 user 的批准范围内 |
 | [Handoff](theory/agency/handoff.md) | 职责转交的三种方向：Delegate、Return、Resume，支持语义确认与机制确定性两类接收 |
-| [Footprint](theory/agency/footprint.md) | 行动后留在外部世界的变化，始终有主有结局。Pure 行动局限于会话内，其余行动留下 Footprint |
+| [Footprint](theory/agency/footprint.md) | 不属于最终交付物、活过当前 Session 且不会自动归位的外部占留或临时状态偏差，按受控面确定性盘点托管与非受控面显式核销分层治理 |
 | [Issue](theory/delivery/issue.md) | 现状与预期的差距，写给 user 与技术同事看 |
 | [Task](theory/delivery/task.md) | user 注意力的一个域，分一次性与常驻两类，由唯一 Mate 负责，含 Pending |
 | [Spec](theory/delivery/spec.md) | 交给 agent 执行的说明，综合已定决定与测试接缝 |

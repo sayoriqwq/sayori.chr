@@ -35,6 +35,6 @@ Probe 提供依据，取舍回到[决定](decision.md)
 - UI 已选定，Probe 仍供正式实现对照，保留到真实版本完成
 - 测量脚本、样本或基线仍有正式用途时，归入对应的测试或依据
 
-Probe 起的服务、脚本与数据都是 [Byproduct](../agency/footprint.md#kinds)：产生时登记，退役时先承接结论与仍有用途的材料，其余按 [Footprint 的 Ending](../agency/footprint.md#ending) 收回
+Probe 起的服务、脚本与临时数据若在结束后不会自动归位，均属 [Footprint](../agency/footprint.md#boundary)：按所在[控制面](../agency/footprint.md#surfaces)管理，退役时先承接结论与仍有用途的材料，其余按 [Footprint 的 Ending](../agency/footprint.md#ending) 归位
 
 [Communication](index.md)

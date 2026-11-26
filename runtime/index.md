@@ -29,7 +29,7 @@ validity: confirmed
 | --- | --- | --- |
 | 运行形态 | [派生](../theory/evolution/derivation.md#runtime) | [形态](architecture.md) |
 | 唤醒分级 | [职责树](../theory/agency/crew.md#notify) | [唤醒](wake.md) |
-| Footprint 登记契约 | [Footprint](../theory/agency/footprint.md#register) | [Logbook 的 Contracts](logbook.md#contracts) |
+| Footprint 控制面分工 | [Footprint](../theory/agency/footprint.md#surfaces) | [Logbook 的 Places](logbook.md#places)，工作区盘点归[工作区基座](../dev/git.md#audit) |
 | 批准记录契约 | [批准](../theory/agency/approval.md) | [Logbook 的 Contracts](logbook.md#contracts) |
 | 决定记录回执 | [决定](../theory/communication/decision.md#logbook) | [Logbook 的 Contracts](logbook.md#contracts) |
 | 工作范围呈现分级 | [工作范围](../theory/delivery/coverage.md#expression) | [Logbook 的 Contracts](logbook.md#contracts) |
@@ -46,7 +46,7 @@ validity: confirmed
 | --- | --- |
 | [Architecture](architecture.md) | 协作层的运行载体、跨宿主扩展分级、端口边界隔离、机制与内容分工以及边界验证规范。设计协作层架构、接入新宿主或划分机制与验证边界时读 |
 | [Logbook](logbook.md) | 持久日志、本地易失状态、Task 文档与环境四类存储位置的职责划分，事件种类与理论出处对照，以及核心记录的上游契约。新增事件、划分存储边界或核对记录契约时读 |
-| [Delegation](delegation.md) | 职责树上下层之间的派活后置提交点、交回回落、验收、结束委托、阶段收口与任务撤除以及退站门禁状态机。设计或修改派活、交回、验收、收口与退站流程时读 |
+| [Delegation](delegation.md) | Task 与 Delegation 两层拆分、派活后置提交点、交回回落、验收与范围修订、阶段收口与任务撤除以及退站门禁状态机。设计或修改派活、交回、验收、收口与退站流程时读 |
 | [Station](station.md) | Station 的身份与 Sailor 专业、Firstmate 单一入口与重启恢复、常驻焦点以及 /branch 主题分叉规范。设计或修改角色身份、入口恢复、焦点维护或分支协议时读 |
 | [View](view.md) | 面向 user 的只读职责树视图的信息组织、分层阅读、键鼠交互以及进出 Station 的导航规范。设计或修改只读浮层、状态栏计数或进出交互时读 |
 | [Wake](wake.md) | 可查、常驻与唤醒三级注意力的分配规则、事件驱动观测与送达边界以及各类唤醒的停止条件。设计通知层级、修改唤醒规则或解决重复唤醒问题时读 |

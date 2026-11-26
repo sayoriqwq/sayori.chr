@@ -33,7 +33,7 @@ Resume 和中断后的接手，交出方往往已经不在。交接照样成立�
 
 ## Basis
 
-交出的是记录入口：所接的 [Task](../delivery/task.md#information) 或 [Ticket](../delivery/ticket.md)，接收者从这里取得目标、进展、未完责任与未结束的 Footprint。只有打算、没有结果的条目，按 [Logbook 的 Action](../primitive/logbook.md#action) 对照环境核对
+交出的是记录入口：所接的 [Task](../delivery/task.md#information) 或 [Ticket](../delivery/ticket.md)，接收者从这里取得目标、进展、未完责任与非受控面 Footprint 挂账。需要核实外部现状时，始终以环境为真源对照检查
 
 Delegate 时，另外交代三件只属于这次交接的事：
 
@@ -45,6 +45,6 @@ Delegate 时，另外交代三件只属于这次交接的事：
 
 ## Return
 
-交回实际结果、证据、剩余责任与未结束的 [Footprint](footprint.md#hold)。交回经机制落盘后，审阅与推进的控制权回到上层。下层节点在到达结束条件前保持存活以备追问，并继续托管其自身启动且尚未关闭的活跃资源，直至确认关闭并完成收口
+交回实际结果、证据、剩余责任与需要由上层收口核销的 [Footprint](footprint.md#ending)。交回经机制落盘后，审阅与推进的控制权回到上层。下层节点在被上层结束委托前保持存活以备追问，并继续托管其自身启动且尚未关闭的活跃资源，直至确认关闭并完成收口
 
 [Agency](index.md)
