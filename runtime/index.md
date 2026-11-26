@@ -29,15 +29,15 @@ validity: confirmed
 | --- | --- | --- |
 | 运行形态 | [派生](../theory/evolution/derivation.md#runtime) | [形态](architecture.md) |
 | 唤醒分级 | [职责树](../theory/agency/crew.md#notify) | [唤醒](wake.md) |
-| Effect 登记契约 | [Effect](../theory/agency/effect.md#register) | [记录的 Contracts](records.md#contracts) |
-| 批准记录契约 | [批准](../theory/agency/approval.md) | [记录的 Contracts](records.md#contracts) |
-| 决定记录回执 | [决定](../theory/communication/decision.md#record) | [记录的 Contracts](records.md#contracts) |
-| 工作范围呈现分级 | [工作范围](../theory/delivery/coverage.md#expression) | [记录的 Contracts](records.md#contracts) |
+| Footprint 登记契约 | [Footprint](../theory/agency/footprint.md#register) | [Logbook 的 Contracts](logbook.md#contracts) |
+| 批准记录契约 | [批准](../theory/agency/approval.md) | [Logbook 的 Contracts](logbook.md#contracts) |
+| 决定记录回执 | [决定](../theory/communication/decision.md#logbook) | [Logbook 的 Contracts](logbook.md#contracts) |
+| 工作范围呈现分级 | [工作范围](../theory/delivery/coverage.md#expression) | [Logbook 的 Contracts](logbook.md#contracts) |
 | 进化回路 | [进化](../theory/evolution/index.md#loop) | [回路](loop.md) |
 | 派生物出处追溯 | [派生](../theory/evolution/derivation.md#provenance) | [回路的 Provenance](loop.md#provenance) |
 | Skill 共享分发 | [Skill](../theory/skill/index.md) | [消费的 Distribution](consumer.md#distribution) |
-| Issue 指针归属 | [Issue](../theory/delivery/issue.md#selection) | [记录的 Contracts](records.md#contracts)，细则归[工作区基座](../dev/index.md) |
-| Ticket 指针归属 | [Ticket](../theory/delivery/ticket.md#composition) | [记录的 Contracts](records.md#contracts)，细则归[工作区基座](../dev/index.md) |
+| Issue 指针归属 | [Issue](../theory/delivery/issue.md#selection) | [Logbook 的 Contracts](logbook.md#contracts)，细则归[工作区基座](../dev/index.md) |
+| Ticket 指针归属 | [Ticket](../theory/delivery/ticket.md#composition) | [Logbook 的 Contracts](logbook.md#contracts)，细则归[工作区基座](../dev/index.md) |
 | 提问呈现格式 | [引领](../theory/communication/leadership.md#questions) | [消息的 Asking](message.md#asking) |
 
 ## Modules
@@ -45,7 +45,7 @@ validity: confirmed
 | Module | Description |
 | --- | --- |
 | [Architecture](architecture.md) | 协作层的运行载体、跨宿主扩展分级、端口边界隔离、机制与内容分工以及边界验证规范。设计协作层架构、接入新宿主或划分机制与验证边界时读 |
-| [Records](records.md) | 持久日志、本地易失状态、Task 文档与环境四类存储位置的职责划分，事件种类与理论出处对照，以及核心记录的上游契约。新增事件、划分存储边界或核对记录契约时读 |
+| [Logbook](logbook.md) | 持久日志、本地易失状态、Task 文档与环境四类存储位置的职责划分，事件种类与理论出处对照，以及核心记录的上游契约。新增事件、划分存储边界或核对记录契约时读 |
 | [Delegation](delegation.md) | 职责树上下层之间的派活后置提交点、交回回落、验收、结束委托、阶段收口与任务撤除以及退站门禁状态机。设计或修改派活、交回、验收、收口与退站流程时读 |
 | [Station](station.md) | Station 的身份与 Sailor 专业、Firstmate 单一入口与重启恢复、常驻焦点以及 /branch 主题分叉规范。设计或修改角色身份、入口恢复、焦点维护或分支协议时读 |
 | [View](view.md) | 面向 user 的只读职责树视图的信息组织、分层阅读、键鼠交互以及进出 Station 的导航规范。设计或修改只读浮层、状态栏计数或进出交互时读 |

@@ -18,7 +18,7 @@ user 无法把预期完整表达出来，Task 与 Spec 都写不全，总会遇�
 
 Outside 有两种：
 
-- **错误**：agent 做了预期之外的事，例如做重、做偏、超出批准。收回，留在外面的变化按 [Effect](../agency/effect.md#kinds) 的意外处理
+- **错误**：agent 做了预期之外的事，例如做重、做偏、超出批准。收回，留在外面的变化按 [Footprint](../agency/footprint.md#kinds) 的意外处理
 - **缺陷**：功能不对。这次工作造成的，修好才算做完。本来就有的不顺手修，汇报并给出可能的去向
 
 > 例：user 新增诊断功能，任务说明写了"参考 DeepSeek harness 的设计"
@@ -33,7 +33,7 @@ Outside 有两种：
 
 user 的回答会改变范围：要的成为 Agreed，不要的成为 Outside
 
-user 明确接受一个问题，也就是知道它存在、这次不关注，它同样成为 Agreed。按 [Decision](../communication/decision.md#record) 记录，之后不再反馈，只在[回执](closeout.md#receipt)留一行。问题变了，重新汇报
+user 明确接受一个问题，也就是知道它存在、这次不关注，它同样成为 Agreed。按 [Decision](../communication/decision.md#logbook) 记录，之后不再反馈，只在[回执](closeout.md#receipt)留一行。问题变了，重新汇报
 
 哪些动作另需批准，见 [Approval 的 Scope](../agency/approval.md#scope)
 

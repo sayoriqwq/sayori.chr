@@ -10,7 +10,7 @@ validity: confirmed
 
 按 [Agency 领域的前提](index.md#premise)，agent 短暂，职责要延续，所以职责一定会换人。交接就是 [Ownership](../primitive/ownership.md) 的转交：任何时刻恰好一个负责人，以接收为准
 
-重要内容在产生时就已经写到外面，见 [Record](../primitive/record.md)，交接传递的是责任和指向这些记录的[入口](../primitive/context-pointer.md)
+重要内容在产生时就已经写到外面，见 [Logbook](../primitive/logbook.md)，交接传递的是责任和指向这些记录的[入口](../primitive/context-pointer.md)
 
 ## Directions
 
@@ -33,7 +33,7 @@ Resume 和中断后的接手，交出方往往已经不在。交接照样成立�
 
 ## Basis
 
-交出的是记录入口：所接的 [Task](../delivery/task.md#information) 或 [Ticket](../delivery/ticket.md)，接收者从这里取得目标、进展、未完责任与未结束的 Effect。只有打算、没有结果的条目，按 [Record 的 Action](../primitive/record.md#action) 对照环境核对
+交出的是记录入口：所接的 [Task](../delivery/task.md#information) 或 [Ticket](../delivery/ticket.md)，接收者从这里取得目标、进展、未完责任与未结束的 Footprint。只有打算、没有结果的条目，按 [Logbook 的 Action](../primitive/logbook.md#action) 对照环境核对
 
 Delegate 时，另外交代三件只属于这次交接的事：
 
@@ -45,6 +45,6 @@ Delegate 时，另外交代三件只属于这次交接的事：
 
 ## Return
 
-交回实际结果、证据、剩余责任与未结束的 [Effect](effect.md#hold)。交回经机制落盘后，审阅与推进的控制权回到上层。下层节点在到达结束条件前保持存活以备追问，并继续托管其自身启动且尚未关闭的活跃资源，直至确认关闭并完成收口
+交回实际结果、证据、剩余责任与未结束的 [Footprint](footprint.md#hold)。交回经机制落盘后，审阅与推进的控制权回到上层。下层节点在到达结束条件前保持存活以备追问，并继续托管其自身启动且尚未关闭的活跃资源，直至确认关闭并完成收口
 
 [Agency](index.md)

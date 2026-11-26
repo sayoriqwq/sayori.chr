@@ -1,7 +1,7 @@
 ---
 title: Git 规约
 description: 将变更理论与收口理论落实到 Git 工程体系：产品仓与版本化记录宿主仓的职责分界、Attempt 到 Run 的变基整理、单次与常驻工作树生命周期、四步清退核查与按职责忽略基座。设计 Git 配置、脚本或工程 Skill 时读
-assertion: Git 规约将变更与收口理论落地为静态基座配置、确定性巡检与工程 Skill，严格区分版本化记录提交与外部 Effect，明确产品仓变基语义整理、两类工作树清退时机与四步现场核查
+assertion: Git 规约将变更与收口理论落地为静态基座配置、确定性巡检与工程 Skill，严格区分版本化记录提交与外部 Footprint，明确产品仓变基语义整理、两类工作树清退时机与四步现场核查
 validity: confirmed
 ---
 # Git
@@ -20,10 +20,10 @@ validity: confirmed
 
 ## Semantics
 
-在 Git 中严格守住 [Record](../theory/primitive/record.md) 与 [Effect](../theory/agency/effect.md) 的正交边界：
+在 Git 中严格守住 [Logbook](../theory/primitive/logbook.md) 与 [Footprint](../theory/agency/footprint.md) 的正交边界：
 
-- **产品仓**：承载代码、理论或公开分发包的正式交付载体。产品仓上的临时工作树与任务分支属于 Byproduct，对外推送、提审 PR 与发布跨越共享与公开边界，按 Intended Effect 与 [Approval](../theory/agency/approval.md) 核对
-- **版本化记录宿主仓**：承载工作区合同、规格、回执与索引的过程记录载体。宿主仓本地提交归属 [Record](../theory/primitive/record.md) 持久化，独立于外部 Effect 登记，服从 Mate 分权提交与差异审阅窗口
+- **产品仓**：承载代码、理论或公开分发包的正式交付载体。产品仓上的临时工作树与任务分支属于 Byproduct，对外推送、提审 PR 与发布跨越共享与公开边界，按 Intended Footprint 与 [Approval](../theory/agency/approval.md) 核对
+- **版本化记录宿主仓**：承载工作区合同、规格、回执与索引的过程记录载体。宿主仓本地提交归属 [Logbook](../theory/primitive/logbook.md) 持久化，独立于外部 Footprint 登记，服从 Mate 分权提交与差异审阅窗口
 
 ## Integration
 

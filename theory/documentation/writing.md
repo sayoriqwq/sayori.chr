@@ -17,7 +17,7 @@ validity: confirmed
 
 正文采用描述性语言正面陈述本模块是什么、做什么、为什么，执行流程采用命令式编号步骤。与相邻模块的分界只在需要分界的入口写一次，例如领域 index 的 Scope
 
-概念定义聚焦自身职责与成立条件，相邻概念的区分依据[边界](../primitive/scope.md#border)与第一性维度展开，说明各自管辖范围。真实出现过的反例统一由 [Case](../evolution/case.md) 承载，在正文示例块中引用链接以辅助说明正向观点
+概念定义聚焦自身职责与成立条件，相邻概念的区分依据[边界](../primitive/scope.md#border)与第一性维度展开，说明各自管辖范围。真实出现过的反例统一由 [Drift](../evolution/drift.md) 承载，在正文示例块中引用链接以辅助说明正向观点
 
 定义与规则采用规约式陈述，避免用问句组织定义或分类条目
 
@@ -74,9 +74,9 @@ Example 把规则落到一个具体场景上，让读者看到规则实际怎样
 
 > 例：在测试集群部署一个验证用的 pod。它是 Byproduct，也留在共享环境，部署前需要批准
 
-Example 优先取自真实经历。取自一条 [Case](../evolution/case.md) 时，在块末附上链接，读者能回到原始记录。这样理论里的规则能追溯到让它成立的经历，Case 也有了被理论吸收的去处
+Example 优先取自真实经历。取自一条 [Drift](../evolution/drift.md) 时，在块末附上链接，读者能回到原始记录。这样理论里的规则能追溯到让它成立的经历，Drift 也有了被理论吸收的去处
 
-Example 与 Case 是两件事：Example 是正文里说明规则的场景，Case 是进化中一次偏差的原始记录。一个 Case 可以被引作 Example，构造的 Example 不需要对应 Case
+Example 与 Drift 是两件事：Example 是正文里说明规则的场景，Drift 是进化中一次偏差的原始记录。一个 Drift 可以被引作 Example，构造的 Example 不需要对应 Drift
 
 ## Punctuation
 
@@ -104,7 +104,7 @@ Example 与 Case 是两件事：Example 是正文里说明规则的场景，Case
 英文风格：
 
 - **标识**：小写与连字符，例如 `special-filenames.md`、`validity: candidate`
-- **建模的概念**：首字母大写，例如 Model、Effect、Handoff
+- **建模的概念**：首字母大写，例如 Model、Footprint、Handoff
 
 leading word 是模型已经理解的紧凑词语，在全文中锚定同一个概念或行为。优先选现成的词，例如 Byproduct、Closeout
 
@@ -124,7 +124,7 @@ leading word 是模型已经理解的紧凑词语，在全文中锚定同一个�
 - **职责改变**：重审断言、description、上层路由、模块边界与相关引用
 - **新增层级**：新增目录、分类或条目前，按 [Organization 的 Hierarchy](organization.md#hierarchy) 确定它在哪一层
 
-追加式写作只用于日志类记录，例如 Decision Log、Case 与 Effect 登记。它们按时间追加，原条保持原样
+追加式写作只用于日志类记录，例如 Decision Log、Drift 与 Footprint 登记。它们按时间追加，原条保持原样
 
 阅读体验是检验标准：
 

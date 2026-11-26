@@ -36,7 +36,7 @@ validity: confirmed
 | [Ticket](ticket.md) | 把 Spec 切成垂直切片交给 Sailor：怎样切、阻塞关系怎样写、什么时候要 user 确认。拆分工作、给 Sailor 写任务，或接收一个 Ticket 时读 |
 | [Change](change.md) | 变更载体的用途与公开性边界、探索试错与正式交付分离、并发隔离与在途现场保护、差异审阅窗口以及分权持久化模型。整理变更历史、保护并发改动或落盘工作记录时读 |
 | [Acceptance](acceptance.md) | 怎样知道工作真的做完了：对照依据、内容接入与使用三层完成度分离、真实消费者验证以及结果判定。准备宣告完成、组织验证或汇报成果前读 |
-| [Closeout](closeout.md) | 一件工作或一个 Task 结束时怎样收尾：解耦工作收口与 Task 撤除、完成复盘、落实记录持久化与 Effect 结局、区分保留与处置并向 user 给出逐项回执。阶段交付或任务撤除时读 |
+| [Closeout](closeout.md) | 一件工作或一个 Task 结束时怎样收尾：解耦工作收口与 Task 撤除、完成复盘、落实记录持久化与 Footprint 结局、区分保留与处置并向 user 给出逐项回执。阶段交付或任务撤除时读 |
 
 ```mermaid
 flowchart LR

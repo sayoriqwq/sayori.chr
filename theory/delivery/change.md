@@ -43,10 +43,10 @@ validity: confirmed
 未落盘的当前差异是 user 检查工作状态与逐行审阅细节的直接现场：
 
 1. 当 user 明确提出审阅差异时，保留未提交现场直至审阅通过或明确阶段结束
-2. 审阅通过或阶段结束后立即完成版本持久化，使[记录](../primitive/record.md)完整落盘
+2. 审阅通过或阶段结束后立即完成版本持久化，使[记录](../primitive/logbook.md)完整落盘
 
 过程记录载体按[职责树](../agency/crew.md)实行 Mate 级分权持久化：每个 Mate 维护并提交所属 Task 的记录，Firstmate 负责公共根级入口与跨任务协调。并行分工避免范围重叠，出现冲突时交由 Firstmate 统一整合写入。某 Task 持续存在未提交记录时，构成 Firstmate 排查该节点尚未完成收口的直接信号
 
-过程记录载体的本地提交归属 [Record](../primitive/record.md) 持久化，独立于 [Effect](../agency/effect.md) 登记。正式交付载体的隔离副本与临时分支属于 Byproduct，对外推送、发布与提审跨越共享与公开边界，按 Intended Effect 与 [Approval](../agency/approval.md) 核对
+过程记录载体的本地提交归属 [Logbook](../primitive/logbook.md) 持久化，独立于 [Footprint](../agency/footprint.md) 登记。正式交付载体的隔离副本与临时分支属于 Byproduct，对外推送、发布与提审跨越共享与公开边界，按 Intended Footprint 与 [Approval](../agency/approval.md) 核对
 
 [Delivery](index.md)

@@ -1,7 +1,7 @@
 ---
 title: 验收
 description: 怎样知道工作真的做完了：对照依据、内容接入与使用三层完成度分离、真实消费者验证以及结果判定。准备宣告完成、组织验证或汇报成果前读
-assertion: 完成与否只能由环境证据对照 Spec 或 Task 当前记录核对，内容完成、接入完成与使用验证各自独立成立。接不接受成果由 user 判断
+assertion: 完成与否只能由环境证据对照 Spec 或 Task 当前记录核对，内容完成、接入完成与使用验证各自独立成立，核心架构交付须独立核对结构契约与范式保真度。接不接受成果由 user 判断
 validity: confirmed
 ---
 # Acceptance
@@ -14,6 +14,7 @@ Ticket 全部关闭、命令执行成功、PR 已合并，都只是输入。agen
 
 - **软件功能**：核对最重要的完整使用路径
 - **没有用户交互的工作**：调查是否回答了所需的问题，文档是否支持预期的判断
+- **核心架构与协议交付**：行为测试全绿与语法检查通过只证明现有路径可运行，不自动证明结构建模与边界隔离合格，浅层过程实现同样可以通过全部行为测试。此类交付须按[派生的 Hierarchy](../evolution/derivation.md#hierarchy)将结构契约、非法状态拦截与范式保真度纳入独立核对
 
 ## Separate
 
@@ -33,6 +34,6 @@ Ticket 全部关闭、命令执行成功、PR 已合并，都只是输入。agen
 
 agent 做核对，把结果交给 user，接不接受这份成果是 user 的[判断](../primitive/judgment.md)
 
-无法复现或无法观察的部分，写明证据缺口。测试者报告观察与初步推断。放宽验收、接受限制、延期或取消，同样由 user 决定，按 [Decision](../communication/decision.md#record) 记录。结果进入 [Closeout](closeout.md) 的回执
+无法复现或无法观察的部分，写明证据缺口。测试者报告观察与初步推断。放宽验收、接受限制、延期或取消，同样由 user 决定，按 [Decision](../communication/decision.md#logbook) 记录。结果进入 [Closeout](closeout.md) 的回执
 
 [Delivery](index.md)

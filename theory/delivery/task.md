@@ -31,7 +31,7 @@ Task 按生命周期性质分为两类，统一承载阶段目标与持续职责
 
 ## Information
 
-Task 的当前记录是 [Record](../primitive/record.md) 中的 State，组织以下信息及其入口，正文可以分布在多个文件中：
+Task 的当前记录是 [Logbook](../primitive/logbook.md) 中的 State，组织以下信息及其入口，正文可以分布在多个文件中：
 
 | Item | Content |
 | --- | --- |
@@ -40,7 +40,7 @@ Task 的当前记录是 [Record](../primitive/record.md) 中的 State，组织�
 | Owner | 谁负责整体，哪些部分由其他 agent 负责 |
 | Collaboration | 当前 [Mode](../agency/mode.md) 与有效 [Approval](../agency/approval.md) |
 | Pending | 等 user 回答的问题与等 user 批准的动作 |
-| Effect | 登记中的 [Effect](../agency/effect.md#register) |
+| Footprint | 登记中的 [Footprint](../agency/footprint.md#register) |
 | Related | [Ticket](ticket.md)、交付物与剩余事项的去向 |
 
 环境能证明的事实从原处取得，记录只写[指向](../primitive/context-pointer.md)。记录与环境不一致时，以环境为准，见 [Validity 的 Source](../primitive/validity.md#source)

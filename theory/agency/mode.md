@@ -19,7 +19,7 @@ validity: confirmed
 
 ## HITL
 
-需要 user 判断时当场问，问什么、怎样问见 [Leadership](../communication/leadership.md#questions)。user 的回答形成决定后，按 [Decision 的 Record](../communication/decision.md#record) 记录。Implied 的工作内容同样当场问
+需要 user 判断时当场问，问什么、怎样问见 [Leadership](../communication/leadership.md#questions)。user 的回答形成决定后，按 [Decision 的 Logbook](../communication/decision.md#logbook) 记录。Implied 的工作内容同样当场问
 
 ## AFK
 

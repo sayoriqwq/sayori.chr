@@ -27,9 +27,9 @@ user 选定时，决定形成，内容在 Validity 中即为 `confirmed`。调�
 
 user 可以说明理由，也可以只给出结果。agent 分析出的理由标为 Inference。影响后续方向的重要推断，交给 user 校正
 
-## Record
+## Logbook
 
-Decision Log 是 [Record](../primitive/record.md) 中的 Log。决定一形成就追加，不分 [Mode](../agency/mode.md)：
+Decision Log 是 [Logbook](../primitive/logbook.md) 中的 Log。决定一形成就追加，不分 [Mode](../agency/mode.md)：
 
 - 一条一个决定，写明决定了什么、出处在哪，user 明示与 agent 推断分别标明
 - 决定都要记，并标明轻重：重的影响一整个需求或架构的走向，轻的只是局部或临时的安排，记下来防止忘记
@@ -44,6 +44,6 @@ Decision Log 是 [Record](../primitive/record.md) 中的 Log。决定一形成�
 
 理由按来源标明：来源明示、依据证据推断、无法恢复。当时的条件与今天的变化分开呈现，指出它继续成立的条件与已经变化的依据
 
-需要改变时作出新的决定，按 Record 追加
+需要改变时作出新的决定，按 Logbook 追加
 
 [Communication](index.md)

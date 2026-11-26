@@ -21,7 +21,7 @@ validity: confirmed
 | [Assertion](theory/primitive/assertion.md) | 简明表达关键主张，置于读者最先看到的位置 |
 | [Context Pointer](theory/primitive/context-pointer.md) | 指向所需材料的入口，写明读取用途或条件 |
 | [Ownership](theory/primitive/ownership.md) | 一件事恰好一个负责人，转交以接收为准，负责持续到有结局 |
-| [Record](theory/primitive/record.md) | 活过行动者的外部持久化内容：Log 只追加，State 维护当前版本 |
+| [Logbook](theory/primitive/logbook.md) | 活过行动者的外部持久化内容：Log 只追加，State 维护当前版本 |
 | [Validity](theory/primitive/validity.md) | 环境是现状的唯一真源，其余是缓存。信息的约束力由 Form、Stage 与 Evidence 界定 |
 | [Focus](theory/primitive/focus.md) | 当前对话载体围绕的核心主题锚点，跨会话延续，用来保持讨论方向 |
 | [Alignment](theory/primitive/alignment.md) | 通过交互校准对当前内容的理解，直到足以支持判断 |
@@ -38,7 +38,7 @@ validity: confirmed
 | [Mode](theory/agency/mode.md) | 判断何时取得：HITL 当场问，AFK 离场前问好，默认 HITL |
 | [Approval](theory/agency/approval.md) | 具体动作是否在 user 的批准范围内 |
 | [Handoff](theory/agency/handoff.md) | 职责转交的三种方向：Delegate、Return、Resume，支持语义确认与机制确定性两类接收 |
-| [Effect](theory/agency/effect.md) | 行动后留在外部世界的变化，始终有主有结局。Pure 行动局限于会话内，Effectful 行动留下 Effect |
+| [Footprint](theory/agency/footprint.md) | 行动后留在外部世界的变化，始终有主有结局。Pure 行动局限于会话内，其余行动留下 Footprint |
 | [Issue](theory/delivery/issue.md) | 现状与预期的差距，写给 user 与技术同事看 |
 | [Task](theory/delivery/task.md) | user 注意力的一个域，分一次性与常驻两类，由唯一 Mate 负责，含 Pending |
 | [Spec](theory/delivery/spec.md) | 交给 agent 执行的说明，综合已定决定与测试接缝 |
@@ -48,7 +48,7 @@ validity: confirmed
 | [Attempt](theory/delivery/change.md#integration) | 探索期在隔离副本内反复尝试与验证产生的过程变更 |
 | [Run](theory/delivery/change.md#integration) | 成果对齐主干基线并按粗粒度重整语义后接入正式主干的交付阶段 |
 | [Acceptance](theory/delivery/acceptance.md) | 用环境证据对照 Spec 或 Task 当前记录核对完成，内容、接入与使用三层独立成立 |
-| [Closeout](theory/delivery/closeout.md) | 解耦为工作收口与 Task 撤除两层，完成复盘、记录落盘、Effect 结局与逐项回执 |
+| [Closeout](theory/delivery/closeout.md) | 解耦为工作收口与 Task 撤除两层，完成复盘、记录落盘、Footprint 结局与逐项回执 |
 | [Todo](theory/delivery/task.md#identity) | 当前 Session 内的待办，跨 Session 待办以 Task 为准 |
 | [Module](theory/documentation/organization.md#module) | 一个文件承担单一职责的组织单元 |
 | [Directory](theory/documentation/organization.md#directory) | 以位置与层级表达归属，index 只写前提、边界与路由 |
@@ -58,7 +58,7 @@ validity: confirmed
 | [Leading Word](theory/documentation/writing.md#language) | 模型已理解的紧凑词语，在全文锚定同一概念或行为 |
 | [Skill](theory/skill/index.md) | 行为治理单元，具备独立身份与完全自包含的可分发包形态，成立条件是可复发的跑偏 |
 | [Derivation](theory/evolution/derivation.md) | 将理论重组为可独立支持行动的运行产物并保持出处可追溯 |
-| [Case](theory/evolution/case.md) | 一次偏差的可检查记录，只追加，经吸收的典型案例沉淀于 [cases/](cases/index.md) |
+| [Drift](theory/evolution/drift.md) | 一次偏差的可检查记录，只追加，经吸收的典型案例沉淀于 [cases/](cases/index.md) |
 | [Evaluation](theory/evolution/evaluation.md) | 用证据核对一项修订是否带来值得保留的改善 |
 
 ## Language Whitelist

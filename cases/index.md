@@ -1,16 +1,16 @@
 ---
 title: 精选案例
 description: 已被理论或设计吸收的真实偏差案例库，保存预期、实际、证据与归因，供规则正文链接回溯。查看某条规则背后的真实反例或核对偏差依据时读
-assertion: 这里保存已被理论或设计正式吸收的脱敏经典 Case，按预期、实际、证据与归因组织，使每条规则的反例都可回溯到真实经历
+assertion: 这里保存已被理论或设计正式吸收的脱敏经典 Drift，按预期、实际、证据与归因组织，使每条规则的反例都可回溯到真实经历
 validity: confirmed
 ---
 # Cases
 
 ## Admission
 
-本目录只收录已被[理论](../theory/index.md)或[设计](../runtime/index.md)正式吸收并链接引用的典型偏差，运行期全量原始 Case 仍留在各工作区的事件存储中，详见[回路的 Case](../runtime/loop.md#case)
+本目录只收录已被[理论](../theory/index.md)或[设计](../runtime/index.md)正式吸收并链接引用的典型偏差，运行期全量原始 Drift 仍留在各工作区的事件存储中，详见[回路的 Drift](../runtime/loop.md#drift)
 
-每条案例按[案例](../theory/evolution/case.md)拆开预期、实际、证据与归因，剔除具体消费工作区的私密业务路径，保留可核对的事实要点
+每条案例按 [Drift](../theory/evolution/drift.md) 拆开预期、实际、证据与归因，剔除具体消费工作区的私密业务路径，保留可核对的事实要点
 
 ## Modules
 

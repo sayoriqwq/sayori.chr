@@ -10,7 +10,7 @@ validity: confirmed
 
 讨论跨了多个 Session，定下的决定散在对话里，要交给新的 agent 执行时，把它们整理成一份 Spec。一个 Session 的上下文装得下的工作，不需要 Spec
 
-Spec 只写已定的内容。还在对齐中的内容留在对话、[Decision Log](../communication/decision.md#record) 与 [Task](task.md#information) 的 Pending 里，定下之后再进 Spec。一个 Task 可以先后有多个 Spec
+Spec 只写已定的内容。还在对齐中的内容留在对话、[Decision Log](../communication/decision.md#logbook) 与 [Task](task.md#information) 的 Pending 里，定下之后再进 Spec。一个 Task 可以先后有多个 Spec
 
 ## Content
 
@@ -33,6 +33,6 @@ Spec 只写已定的内容。还在对齐中的内容留在对话、[Decision Lo
 
 ## Change
 
-已定的决定改变，是一次新的 Decision：按 [Decision 的 Record](../communication/decision.md#record) 追加，更新 Spec 正文，被取代的内容标为 `superseded`。Task 负责人按 [Crew 的 Notify](../agency/crew.md#notify) 通知受影响的负责人。已有结果保留原样，按新要求重新验收，还没核对的部分标明待核对
+已定的决定改变，是一次新的 Decision：按 [Decision 的 Logbook](../communication/decision.md#logbook) 追加，更新 Spec 正文，被取代的内容标为 `superseded`。Task 负责人按 [Crew 的 Notify](../agency/crew.md#notify) 通知受影响的负责人。已有结果保留原样，按新要求重新验收，还没核对的部分标明待核对
 
 [Delivery](index.md)

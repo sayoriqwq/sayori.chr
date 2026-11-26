@@ -21,7 +21,7 @@ validity: confirmed
 | --- | --- | --- |
 | [批准](../theory/agency/approval.md) | `confirmed` | 动作在批准范围内就直接执行，不在范围内就停在草稿，只把缺少的判断交给 user |
 | [职责树](../theory/agency/crew.md) | `confirmed` | user 是 Captain，对全部结果负责。每个 Workspace 独立承载一棵职责树，agent 负责组织与执行，user 只做判断，可以放心离开，回来时能可靠地接上 |
-| [Effect](../theory/agency/effect.md) | `confirmed` | agent 短暂，Effect 持久，user 负责却不在场。所以不留下没人知道、没人管的东西：每个 Effect 始终有负责人、有结局，user 对外部状态的认识与实际一致 |
+| [Footprint](../theory/agency/footprint.md) | `confirmed` | agent 短暂，Footprint 持久，user 负责却不在场。所以不留下没人知道、没人管的东西：每个 Footprint 始终有负责人、有结局，user 对外部状态的认识与实际一致 |
 | [交接](../theory/agency/handoff.md) | `confirmed` | 任何时刻，一份职责恰好有一个负责人。交接以接收为准，区分语义确认接收与机制确定性接收两种等价方式，接收者从外部记录取得依据 |
 | [Agency](../theory/agency/index.md) | `confirmed` | agent 短暂，user 负责却不一定在场。本领域让职责、变化与判断都不因此丢失：职责始终有人负责，变化始终有结局，user 的判断不由 agent 代替 |
 | [协作模式](../theory/agency/mode.md) | `confirmed` | user 的判断不由 agent 代替。Mode 只决定判断什么时候取得：HITL 当场问，AFK 离场前问好，问不到的停下记入 Pending，AFK 期间只有 Implied 的工作内容由 Mate 选择 |
@@ -33,9 +33,9 @@ validity: confirmed
 | [引领](../theory/communication/leadership.md) | `confirmed` | 判断归 user，判断的准备归 agent。每一点上 user 先判断，agent 再回应：只问当前焦点核心的未知，选项打散排位且只附理由与冲突指标，不附推荐 |
 | [理解负担](../theory/communication/load.md) | `confirmed` | 理解负担主要由 agent 承担，user 的注意力留给判断。向上建构理论时由特例提炼本体抽象，向下说明结果时由抽象落回具体变化 |
 | [实证探索](../theory/communication/probe.md) | `confirmed` | 语言和现有材料不足以支持判断时，agent 在关键维度上构建足够真实的最简实践，取得依据 |
-| [验收](../theory/delivery/acceptance.md) | `confirmed` | 完成与否只能由环境证据对照 Spec 或 Task 当前记录核对，内容完成、接入完成与使用验证各自独立成立。接不接受成果由 user 判断 |
+| [验收](../theory/delivery/acceptance.md) | `confirmed` | 完成与否只能由环境证据对照 Spec 或 Task 当前记录核对，内容完成、接入完成与使用验证各自独立成立，核心架构交付须独立核对结构契约与范式保真度。接不接受成果由 user 判断 |
 | [变更](../theory/delivery/change.md) | `confirmed` | 正式交付载体与过程记录载体各司其职，安全入库边界由公开性决定。探索期的局部试错与进入主干的正式交付分属两个阶段，并发工作在隔离副本推进并保护他人现场，持久化提交服从 user 的差异审阅窗口并在收口时落实 |
-| [收口](../theory/delivery/closeout.md) | `confirmed` | 收口解耦为工作收口与 Task 撤除两层。收口分别核对经验复盘、记录持久化、Effect 结局与职责转交，保留价值、正式归属与最终处置独立判断，版本提交在差异审阅窗口后完成落盘 |
+| [收口](../theory/delivery/closeout.md) | `confirmed` | 收口解耦为工作收口与 Task 撤除两层。收口分别核对经验复盘、记录持久化、Footprint 结局与职责转交，保留价值、正式归属与最终处置独立判断，版本提交在差异审阅窗口后完成落盘 |
 | [工作范围](../theory/delivery/coverage.md) | `confirmed` | 范围以 user 对这次结果的预期为准，它约束 agent 做到哪里，也决定向 user 汇报什么。Agreed 照做，Implied 定下来并说明，Outside 按错误或缺陷处置并汇报 |
 | [交付](../theory/delivery/index.md) | `confirmed` | user 无法把预期完整表达出来，注意力又极其有限。本领域让交付与预期之间的差异始终可见，结束的工作退出注意力 |
 | [Issue](../theory/delivery/issue.md) | `confirmed` | Issue 记录现状与 user 预期之间的差距，写给 user 与同事看，对技术人员可读 |
@@ -52,8 +52,8 @@ validity: confirmed
 | [组织](../theory/documentation/organization.md) | `confirmed` | 一个文件承担一个职责，目录用位置表达归属，文档入口让读者打开之前能挑选、打开之后先看到主张 |
 | [特殊文件名](../theory/documentation/special-filenames.md) | `confirmed` | 一些文件名带有约定：看到名字，就知道它承担什么、谁可以写 |
 | [书写](../theory/documentation/writing.md) | `confirmed` | 每个模块正面陈述自己的内容，按 user 的重点组织，读起来美观、有层次，一眼看到重点 |
-| [案例](../theory/evolution/case.md) | `confirmed` | 一次偏差的可检查记录，留下的是事实与证据，归因单独标明 |
-| [派生](../theory/evolution/derivation.md) | `confirmed` | 按实际运行需要重组理论，派生说明能独立支持正确行动，关键含义不丢，来源由设计层或维护元数据可追溯 |
+| [派生](../theory/evolution/derivation.md) | `confirmed` | 概念沿理论、运行时规范、强类型结构契约与必要决策文档单向派生，规则按结构契约、测试、静态检查与文档的语义递减层级落实，来源由设计层或维护元数据可追溯 |
+| [Drift](../theory/evolution/drift.md) | `confirmed` | 一次偏差的可检查记录，留下的是事实与证据，归因单独标明 |
 | [检验](../theory/evolution/evaluation.md) | `confirmed` | 在原定目标与边界不变的前提下，用证据看一项修改是否带来足够可信、值得保留的改善 |
 | [进化](../theory/evolution/index.md) | `confirmed` | agent 不会从经验中学习。user 的纠正都要落到 agent 下次得到的东西上，留下的每一条都要值得它占的位置 |
 | [理论](../theory/index.md) | `confirmed` | 组织 Sayori 关于"我和 agent 如何协作"的全部核心理论，作为理解的依据与派生各类运行实现的真源 |
@@ -66,8 +66,8 @@ validity: confirmed
 | [焦点](../theory/primitive/focus.md) | `confirmed` | 焦点是当前对话载体围绕的核心主题锚点，跨会话延续，用来保持讨论方向并辨认哪些展开仍在回应同一个问题 |
 | [原语](../theory/primitive/index.md) | `confirmed` | 原语是上层理论的意思，领域的规则靠它们说清。每个原语只在这里定义一次，不依赖上层，也不依赖载体 |
 | [判断](../theory/primitive/judgment.md) | `confirmed` | 判断是对结果负责的人对可行去向作取舍，在本理论里默认是 user。agent 做的是核对、推断与授权内的选择，它们是判断的准备或执行 |
+| [Logbook](../theory/primitive/logbook.md) | `confirmed` | 要活过行动者的内容，产生时就写到外面。流水只追加，当前状态从流水推出或单独维护 |
 | [负责](../theory/primitive/ownership.md) | `confirmed` | 任何时刻，一件事恰好有一个负责人。转交以接收为准，负责持续到这件事有结局 |
-| [记录](../theory/primitive/record.md) | `confirmed` | 要活过行动者的内容，产生时就写到外面。流水只追加，当前状态从流水推出或单独维护 |
 | [作用域](../theory/primitive/scope.md) | `confirmed` | 说明一个对象在指定维度上覆盖什么、到哪里为止，每种范围只为自己的维度下结论 |
 | [效力](../theory/primitive/validity.md) | `confirmed` | 环境是现状的唯一真源，记录、记忆与总结都是它的缓存。每条信息的约束力清楚可辨：它是什么形态，走到哪个阶段，凭什么证据成立 |
 | [启用](../theory/skill/activation.md) | `confirmed` | Skill 有显式调用与开放给模型两种方式，本质是分层：内部与独立流程的 Skill 不在日常工作中触发，所以多数默认显式。稳定流程，或本来就期望模型遵循的行为，才开放，并要设计好 description |
@@ -80,13 +80,13 @@ validity: confirmed
 
 | 模块 | 阶段 | 断言 |
 | --- | --- | --- |
-| [形态](../runtime/architecture.md) | `confirmed` | 协作协议独立于具体宿主运行，按宿主扩展能力在原生扩展与输出退化之间择优实现。系统沿八个抽象端口隔离核心协议与外部实现，必须稳定成立的规则交由机制守卫，其余外部化为带出处的内容，验证守卫扩展点与协议不变量 |
+| [形态](../runtime/architecture.md) | `confirmed` | 协作协议独立于具体宿主运行，按宿主扩展能力在原生扩展与输出退化之间择优实现。系统沿八个抽象端口隔离核心协议与外部实现，协议语义优先翻译为强类型代数结构与生态原生抽象，按结构契约、测试、静态检查与内容逐层守卫不变量 |
 | [消费](../runtime/consumer.md) | `confirmed` | 协作层与工作区基座采用正式化的单一共享分发，消费工作区仅保留薄适配与自身业务。每个工作区是独立的职责领域，规则按作用域从广到窄依次匹配归层，协作协议与工作区基座全机各仅一份 |
 | [委托](../runtime/delegation.md) | `confirmed` | 派活遵循先启就绪后落盘的后置提交点以实现机制确定性接收，交回、验收与结束分属三个独立事实，收口解耦为阶段收口与任务撤除两层，委托结束事件是退站的唯一门禁 |
 | [Runtime](../runtime/index.md) | `confirmed` | 理论定义跨 runtime 恒成立的概念与主张，本目录定义 sayori 协作层的上游设计规范，sayori.run 严格按此落实。设计由 agent 提出候选，经 user 确认成为实现真源 |
-| [回路](../runtime/loop.md) | `confirmed` | 运行期 Case 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Case 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
+| [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同与依据，环境作为现状唯一真源。读写共享单一强类型正交代数契约与唯一确定性聚合核，记录、核对与批准各自沿边界独立成立 |
+| [回路](../runtime/loop.md) | `confirmed` | 运行期 Drift 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Drift 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
 | [消息](../runtime/message.md) | `confirmed` | 跨通道输入统一附带结构化来源信封以保真出处，出处标记与批准核对各自按边界独立成立。行级意图标注让原话与意图对人和模型同等可见，向 user 提问并列决策点、选项与代价，默认保持中性 |
-| [记录](../runtime/records.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同与依据，环境作为现状唯一真源。读写共享单一强类型契约，记录、核对与批准各自沿边界独立成立 |
 | [Station](../runtime/station.md) | `confirmed` | 每个 Station 拥有固定作用域、单一承载会话与一行常驻焦点。Firstmate 经单一前台入口恢复或新建，重启恢复由协作层独占，/branch 专责选定讨论主题并与实施批准边界分离 |
 | [视图](../runtime/view.md) | `confirmed` | 职责树视图是唯一的零模型只读浮层，按原诉求分四类视角呈现，首层足以支撑当前判断，原据按需展开。视图专注只读观察与快速定位，判断与批准留在真实对话上下文中作出 |
 | [唤醒](../runtime/wake.md) | `confirmed` | 所有变化默认落在可查一级，按注意力与额度代价分为可查、常驻与唤醒三级。观测由增量游标与变更流驱动，业务状态、通知送达与原动作结果三者严格分离，每个唤醒来源都有明确停止条件 |
@@ -95,7 +95,7 @@ validity: confirmed
 
 | 模块 | 阶段 | 断言 |
 | --- | --- | --- |
-| [Git 规约](../dev/git.md) | `confirmed` | Git 规约将变更与收口理论落地为静态基座配置、确定性巡检与工程 Skill，严格区分版本化记录提交与外部 Effect，明确产品仓变基语义整理、两类工作树清退时机与四步现场核查 |
+| [Git 规约](../dev/git.md) | `confirmed` | Git 规约将变更与收口理论落地为静态基座配置、确定性巡检与工程 Skill，严格区分版本化记录提交与外部 Footprint，明确产品仓变基语义整理、两类工作树清退时机与四步现场核查 |
 | [工作区基座](../dev/index.md) | `confirmed` | 工作区基座是成品的工作区基础装配方案，向上落实理论，向内接入协作层基础实现，并按决策性质将工程规约落实为静态基座配置、确定性检查机制与独立工程 Skill，全部理论真源与出处说明留在本仓 |
 | [工程 Skill](../dev/skills.md) | `confirmed` | 工作区基座交付的每份工程 Skill 都是具备独立身份与完全自包含的可分发包，消费工作区通过薄适配按名称组合并只收紧不放宽，仅登记已有真实案例支撑的治理型 Skill，理论出处统一维护于本页 |
 | [校验基建](../dev/verification.md) | `confirmed` | 工作区校验基建严格分离内容完成、接入完成与使用验证，测试优先守卫架构扩展点、端口契约与协议不变量，并以轻量确定性检查机制承担机械可判定的结构与卫生自检 |
@@ -116,7 +116,7 @@ validity: confirmed
 | [聚焦独占空标签页滞留](../cases/focused-retired-tab.md) | `confirmed` | 已收口的受管独占空标签页即使当前持有焦点也应关闭并将焦点切回 Firstmate，以消除已收口窗口滞留 |
 | [跨区工作树扫描淹没本区发现](../cases/foreign-worktrees-noise.md) | `confirmed` | 工作区环境观察必须严格限定在本工作区作用域之内，避免跨区枚举共享仓库状态淹没本区真正需要判断的发现 |
 | [工作区工程卫生规则缺位](../cases/git-hygiene-gap.md) | `confirmed` | 已合入工作树清退、草稿分支识别与忽略文件纪律属于跨工作区通用的工程层规范，缺位会在各消费区反复造成仓库卫生残留 |
-| [精选案例](../cases/index.md) | `confirmed` | 这里保存已被理论或设计正式吸收的脱敏经典 Case，按预期、实际、证据与归因组织，使每条规则的反例都可回溯到真实经历 |
+| [精选案例](../cases/index.md) | `confirmed` | 这里保存已被理论或设计正式吸收的脱敏经典 Drift，按预期、实际、证据与归因组织，使每条规则的反例都可回溯到真实经历 |
 | [保留材料误作完成处置](../cases/preservation-is-not-disposition.md) | `confirmed` | 保留价值、正式归属与最终处置是三个独立判断，记录保管人或搬移位置不能替代按目录职责完成归位与清退 |
 | [离开回归后的信息过载](../cases/reentry-overload.md) | `confirmed` | 状态视图必须按原诉求持久呈现未结事项与待决项，避免按短时间窗口截断或迫使 user 从长文与决策清单里自行拼接全貌 |
 | [交回缺少子作用域声明](../cases/return-missing-declaration.md) | `confirmed` | 派活时在父子作用域原子建立一致的工作声明，才能保证交回与验收共享同一前置而不事后拒收 |

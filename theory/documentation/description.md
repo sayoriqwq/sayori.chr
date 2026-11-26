@@ -41,6 +41,6 @@ description 是一种[上下文指针](../primitive/context-pointer.md)，指向
 
 - **换位**：把它放到相邻内容下面，应该显得不对劲。很多内容都能共用的 description，还不够具体
 - **试选**：拿几条真实请求试一试：该选中的被选中，相邻任务的请求不被选中
-- **修正**：漏选时补上缺失的任务说法，误选时收窄范围或补边界。偏差记为 [Case](../evolution/case.md)
+- **修正**：漏选时补上缺失的任务说法，误选时收窄范围或补边界。偏差记为 [Drift](../evolution/drift.md)
 
 [Documentation](index.md)

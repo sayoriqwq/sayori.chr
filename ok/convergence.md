@@ -8,7 +8,7 @@ validity: confirmed
 
 ## Position
 
-[进化](../theory/evolution/index.md)里的 Runtime 从理论派生，供 agent 做业务工作时取得。维护本仓就是整理理论与 runtime 设计本身，所以这里的规则不算 Runtime，也不记 Case。规则不好用时，和 user 直接改
+[进化](../theory/evolution/index.md)里的 Runtime 从理论派生，供 agent 做业务工作时取得。维护本仓就是整理理论与 runtime 设计本身，所以这里的规则不算 Runtime，也不记 Drift。规则不好用时，和 user 直接改
 
 ## Parts
 
@@ -21,7 +21,7 @@ validity: confirmed
 
 OpenKnowledge 是知识图谱，本仓期望概念聚合、统一。所以这里比一般文档多一条约束：已有词汇或已定义的内容，沿用原来的说法，不另造同类表述。一个意思在全仓只用一种说法
 
-> 例：对具体动作的放行统一叫批准，对应概念词 Approval，不混用许可、授权、认可。行动造成的变化统一叫 Effect，不另写后果
+> 例：对具体动作的放行统一叫批准，对应概念词 Approval，不混用许可、授权、认可。行动留在外部世界的变化统一叫 Footprint，不另写后果
 
 一般文档没有这条限制，表意好、可读性好才是重点，见[书写](../theory/documentation/writing.md)
 

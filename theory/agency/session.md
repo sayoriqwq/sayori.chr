@@ -12,7 +12,7 @@ Mate 负责一个 Task，可能持续几周。承载它的 Session 却很短暂�
 
 所以 Session 理论守住一条不变式：丢掉任何一个 Session，都不丢任何重要的东西。由此，结束 Session 是常态，照常处理即可
 
-这是 [Agency 领域的前提](index.md#premise)落在职责上。[Effect](effect.md#premise) 处理留在外面的变化，Session 处理要延续下去的职责
+这是 [Agency 领域的前提](index.md#premise)落在职责上。[Footprint](footprint.md#premise) 处理留在外面的变化，Session 处理要延续下去的职责
 
 ## Identity
 
@@ -24,13 +24,13 @@ Mate 负责一个 Task，可能持续几周。承载它的 Session 却很短暂�
 
 ## Outside
 
-凡是要活过 Session 的，产生时就写到 Session 之外，见 [Record](../primitive/record.md)。在本领域，它们的权威位置是：
+凡是要活过 Session 的，产生时就写到 Session 之外，见 [Logbook](../primitive/logbook.md)。在本领域，它们的权威位置是：
 
 | Item | Home |
 | --- | --- |
 | 目标、进展、Pending | [Task](../delivery/task.md#information) |
-| Effect 登记 | [Effect](effect.md#register) |
-| 决定与理由 | [Decision Log](../communication/decision.md#record) |
+| Footprint 登记 | [Footprint](footprint.md#register) |
+| 决定与理由 | [Decision Log](../communication/decision.md#logbook) |
 | 当前状态快照 | [Crew 的状态入口](crew.md#visibility) |
 
 Session 里只留下丢了也无妨的东西，例如推理过程、临时的 todo、读过的文件内容

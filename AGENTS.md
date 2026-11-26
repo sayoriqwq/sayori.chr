@@ -2,7 +2,7 @@
 
 本仓保存 user 关于"我和 agent 如何协作"的最高愿景、全部核心理论以及上游设计。本仓根部文件组织自举遵循[特殊文件名](theory/documentation/special-filenames.md)及[工作区基座](dev/workspace.md)的基础规范
 
-本文件与 [ok/](ok/index.md) 是本仓使用 OpenKnowledge 的收敛入口，独立于进化里的派生运行产物，维护本仓不记 Case。规则不好用时和 user 直接改
+本文件与 [ok/](ok/index.md) 是本仓使用 OpenKnowledge 的收敛入口，独立于进化里的派生运行产物，维护本仓不记 Drift。规则不好用时和 user 直接改
 
 ## Reading
 

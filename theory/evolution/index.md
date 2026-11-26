@@ -19,17 +19,17 @@ validity: confirmed
 
 ## Loop
 
-理论经[派生](derivation.md)成为 Runtime，agent 用 Runtime 工作。工作中出现偏差，记成 [Case](case.md)，据此修改理论或 Runtime，再[检验](evaluation.md)修改是否有效
+理论经[派生](derivation.md)成为 Runtime，agent 用 Runtime 工作。工作中出现偏差，记成 [Drift](drift.md)，据此修改理论或 Runtime，再[检验](evaluation.md)修改是否有效
 
 ```mermaid
 flowchart LR
     T["Theory"] -->|Derivation| R["Runtime"]
-    R -->|使用中的偏差| C["Case"]
+    R -->|使用中的偏差| C["Drift"]
     C -->|修订| T
     C -->|修订| R
 ```
 
-派生是回路的起点。没有 Runtime 就没有使用，也就没有 Case，回路不转。user 的明确决定不需要 Case，可以直接支持修订。Case 怎样存放、由谁在什么时候整理，版本怎样依赖，都属于 runtime
+派生是回路的起点。没有 Runtime 就没有使用，也就没有 Drift，回路不转。user 的明确决定不需要 Drift，可以直接支持修订。Drift 怎样存放、由谁在什么时候整理，版本怎样依赖，都属于 runtime
 
 ## Revision
 
@@ -48,8 +48,8 @@ flowchart LR
 
 | Module | Description |
 | --- | --- |
-| [Derivation](derivation.md) | 理论怎样变成 agent 运行时取得的说明，哪些含义不能丢，以及出处怎样维护。写或修改 runtime、派生 Skill 或追溯理论变更时读 |
-| [Case](case.md) | 一次偏差怎样才算记下来了：要保留什么，观察与归因怎样分开。agent 做错了、被 user 纠正，或出现意外行为时读 |
+| [Derivation](derivation.md) | 理论怎样变成 agent 运行时取得的说明，派生链路、语义递减防线、保真检查与出处维护。写或修改 runtime、派生 Skill 或追溯理论变更时读 |
+| [Drift](drift.md) | 一次偏差怎样才算记下来了：要保留什么，观察与归因怎样分开。agent 做错了、被 user 纠正，或出现意外行为时读 |
 | [Evaluation](evaluation.md) | 一次修订是否真的有效、值不值得保留。修订了理论或 runtime，要决定采不采用时读 |
 
 [Theory](../index.md)

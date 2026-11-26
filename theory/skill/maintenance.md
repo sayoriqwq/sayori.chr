@@ -8,7 +8,7 @@ validity: confirmed
 
 ## Patch
 
-修改的依据是真实的 [Case](../evolution/case.md)。责任不变时，只修暴露出问题的那一处。跑偏的种类、动作范围或成功标准变了，这份 Skill 已经是另一个东西，拆分或新建，不当补丁处理
+修改的依据是真实的 [Drift](../evolution/drift.md)。责任不变时，只修暴露出问题的那一处。跑偏的种类、动作范围或成功标准变了，这份 Skill 已经是另一个东西，拆分或新建，不当补丁处理
 
 偏差先定位再修：没被选中修 description，读不到修加载，选错下一步修 Workflow。不把无关指令追加到正文里，定位方式见[进化的 Revision](../evolution/index.md#revision)
 
