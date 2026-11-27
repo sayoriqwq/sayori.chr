@@ -29,6 +29,8 @@ Task 按生命周期性质分为两类，统一承载阶段目标与持续职责
 
 两类 Task 在职责树中均由唯一 [Mate](../agency/crew.md) 负责，其阶段交付走[工作收口](closeout.md#levels)，终结退出走 Task 撤除，隔离副本的清理节奏见[变更的 Isolation](change.md#isolation)
 
+在退出注意力之前，Task 处于三种在场状态之一：进行中代表正在推进，已完成代表主体工作已结束但尚待最终收口撤除，暂缓代表已建档或完成方案设计但暂不开工。短程或取消的 Task 可直接从进行中或暂缓进入撤除，无须强行经过已完成状态。一旦完成 Task 撤除，该域即永久退出日常注意力视角
+
 ## Information
 
 Task 的当前记录是 [Logbook](../primitive/logbook.md) 中的 State，组织以下信息及其入口，正文可以分布在多个文件中：

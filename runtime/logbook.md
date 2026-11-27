@@ -29,7 +29,7 @@ validity: confirmed
 
 | 事件 | 理论出处 | 语义 |
 | --- | --- | --- |
-| Task 开立与状态切换 | [Task](../theory/delivery/task.md) | 开立工作域并区分暂缓与活跃状态，支持自闭环推进而不强绑下派委托 |
+| Task 开立与状态切换 | [Task](../theory/delivery/task.md) | 开立工作域并区分暂缓、进行中与已完成三种在场状态，支持自闭环推进而不强绑下派委托 |
 | 负责变更 | [负责](../theory/primitive/ownership.md) | 登记或移交某项 Task 的当前负责人 |
 | 委托开立与结束 | [职责树的 Ranks](../theory/agency/crew.md#ranks)与[交接](../theory/agency/handoff.md) | 按唯一委托标识建立与终止具体受派轮次，独立于派活或传话载体，由约定结束方以自身 Station 信封签发结束 |
 | 汇报 | [Task 的 Progress](../theory/delivery/task.md#progress) 与[交接的 Return](../theory/agency/handoff.md#return) | 结构化进展与交回汇报，一次记录供分层阅读 |

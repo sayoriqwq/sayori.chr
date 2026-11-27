@@ -86,10 +86,10 @@ validity: confirmed
 | [Runtime](../runtime/index.md) | `confirmed` | 理论定义跨 runtime 恒成立的概念与主张，本目录定义 sayori 协作层的上游设计规范，sayori.run 严格按此落实。设计由 agent 提出候选，经 user 确认成为实现真源 |
 | [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同、依据与非受控外债挂账，环境作为现状唯一真源。读写共享单一强类型正交代数契约与唯一确定性聚合核，记录、核对、批准与消息投递各自沿边界独立成立 |
 | [回路](../runtime/loop.md) | `confirmed` | 运行期 Drift 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Drift 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
-| [消息](../runtime/message.md) | `confirmed` | 跨通道输入统一附带结构化来源信封以保真出处，出处标记与批准核对各自按边界独立成立。行级意图标注让原话与意图对人和模型同等可见，向 user 提问并列决策点、选项与代价，默认保持中性 |
-| [Station](../runtime/station.md) | `confirmed` | 每个 Station 拥有固定作用域、单一承载会话与一行常驻焦点。Firstmate 经单一前台入口恢复或新建，重启恢复由协作层独占，/branch 专责选定讨论主题并与实施批准边界分离 |
-| [视图](../runtime/view.md) | `confirmed` | 职责树视图是唯一的零模型只读浮层，按原诉求分四类视角呈现，首层足以支撑当前判断，原据按需展开。视图专注只读观察与快速定位，判断与批准留在真实对话上下文中作出 |
-| [唤醒](../runtime/wake.md) | `confirmed` | 所有变化默认落在可查一级，按注意力与额度代价分为可查、常驻与唤醒三级。观测由增量游标与变更流驱动，业务状态、通知送达与原动作结果三者严格分离，每个唤醒来源都有明确停止条件 |
+| [消息](../runtime/message.md) | `confirmed` | 入站自然语言表达经通用语义标注在原文之外分清 Intent 与 Validity.Form，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达 |
+| [Station](../runtime/station.md) | `confirmed` | 职责拓扑严格扁平至深度不超过二，每个 Task 对应唯一 Mate 且不设递归子 Mate。Firstmate 经单一入口 sy firstmate 或简写 sy -c 复活即可恢复全部工作状态，焦点保持轻量本地锚点，/branch 仅创建独立新 Task 或当前 Task 下的平级讨论叶节点 |
+| [视图](../runtime/view.md) | `confirmed` | 职责树视图是唯一的零模型只读控制面，以 INL 注意力投影替代文件搬迁，日常仅呈现 Inbox 与 Now 两个视角。Inbox 以清零为目标集中待处理与异常提醒，Now 展示未撤除任务的进行中、已完成与暂缓状态，已撤除任务永久退出注意力 |
+| [唤醒](../runtime/wake.md) | `confirmed` | 凡是常驻面板静默刷新即可看见的变化一律零唤醒，仅在不唤醒就无法继续已挂起异步链时触发模型回合。待决义务、唤醒投递与后台长任务回调统一为可取消的持久化异步效应协议，默认极致少唤醒并支持偏好配置 |
 
 ## Dev
 
