@@ -82,12 +82,12 @@ validity: confirmed
 | --- | --- | --- |
 | [形态](../runtime/architecture.md) | `confirmed` | 协作协议独立于具体宿主运行，按宿主扩展能力在原生扩展与输出退化之间择优实现。系统沿清晰边界端口遵守依赖倒置隔离核心协议与外部实现，协议语义优先翻译为强类型代数结构与生态原生抽象，按结构契约、测试、静态检查与内容逐层守卫不变量 |
 | [消费](../runtime/consumer.md) | `confirmed` | 协作层与工作区基座采用正式化的单一共享分发，消费工作区仅保留薄适配与自身业务。每个工作区是独立的职责领域，规则按作用域从广到窄依次匹配归层，协作协议与工作区基座全机各仅一份 |
-| [委托](../runtime/delegation.md) | `confirmed` | Task 与 Delegation 拆为两层并支持暂缓建档与自闭环，派活遵循先启就绪后落盘的后置提交点，交回、验收与结束分属独立事实，取消任务直接走任务撤除，退站由约定结束方签发委托结束或所属任务撤除并清零待决与托管活体共同放行 |
+| [委托](../runtime/delegation.md) | `confirmed` | Task 维护工作域与唯一 Mate 负责期，Delegation 专管叶节点 Sailor 的闭合切片工单并支持外部宿主立单通道。交回独立于待决并在验收落槌时当场结算，退回直接唤醒原节点返工，阶段收口与任务撤除强制记录复盘结局，退站主动关停空闲待命受管会话并清退独占空标签页 |
 | [Runtime](../runtime/index.md) | `confirmed` | 理论定义跨 runtime 恒成立的概念与主张，本目录定义 sayori 协作层的上游设计规范，sayori.run 严格按此落实。设计由 agent 提出候选，经 user 确认成为实现真源 |
 | [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同、依据与非受控外债挂账，环境作为现状唯一真源。读写共享单一强类型正交代数契约与唯一确定性聚合核，记录、核对、批准与消息投递各自沿边界独立成立 |
 | [回路](../runtime/loop.md) | `confirmed` | 运行期 Drift 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Drift 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
 | [消息](../runtime/message.md) | `confirmed` | 入站自然语言表达经通用语义标注在原文之外分清 Intent 与 Validity.Form，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达 |
-| [Station](../runtime/station.md) | `confirmed` | 职责拓扑严格扁平至深度不超过二，每个 Task 对应唯一 Mate 且不设递归子 Mate。Firstmate 经单一入口 sy firstmate 或简写 sy -c 复活即可恢复全部工作状态，焦点保持轻量本地锚点，/branch 仅创建独立新 Task 或当前 Task 下的平级讨论叶节点 |
+| [Station](../runtime/station.md) | `confirmed` | 职责拓扑严格扁平至深度不超过二，每个 Task 对应唯一 Mate 且不设递归子 Mate。Firstmate 经 sayori --continue 或简写 sy -c 进入续接、经 sy -cn 显式换班接替即可恢复全部工作状态，焦点随立项与分叉自动锚定并与前置分析合一，/branch 做纯上下文焦点分流并在拍板立项时原地入编 Mate |
 | [视图](../runtime/view.md) | `confirmed` | 职责树视图是唯一的零模型只读控制面，以 INL 注意力投影替代文件搬迁，日常仅呈现 Inbox 与 Now 两个视角。Inbox 以清零为目标集中待处理与异常提醒，Now 展示未撤除任务的进行中、已完成与暂缓状态，已撤除任务永久退出注意力 |
 | [唤醒](../runtime/wake.md) | `confirmed` | 凡是常驻面板静默刷新即可看见的变化一律零唤醒，仅在不唤醒就无法继续已挂起异步链时触发模型回合。待决义务、唤醒投递与后台长任务回调统一为可取消的持久化异步效应协议，默认极致少唤醒并支持偏好配置 |
 
