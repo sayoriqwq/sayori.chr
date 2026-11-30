@@ -111,6 +111,7 @@ validity: confirmed
 | [确认方字段耦合死锁](../cases/confirmedby-deadlock.md) | `confirmed` | 将验收与退站耦合并以自由文本确认方做门禁会导致委托永久死锁，交回、验收与结束必须拆分为三个独立事实且以可信作用域定身份 |
 | [跨会话原批准被重复请示](../cases/cross-session-approval.md) | `confirmed` | 跨会话消息的发送渠道与原批准是否有效分属两个维度，接手节点应先回查原轮批准依据与范围，而非仅因消息经转达就要求重复批准 |
 | [隔离工作区误作单一职责树](../cases/domains-as-one-tree.md) | `confirmed` | 不同业务领域的工作区各自拥有独立职责树与 Firstmate，彼此只共享协作层与工程层底座，不构成跨区上下级管理关系 |
+| [已完成切片占据顶栏](../cases/eager-sailor-tabs.md) | `confirmed` | 正式工单需要可续接的独立会话，只有实时对话需要窗口。退站须区分进程已退出与容器已确认窗格空闲 |
 | [直接进入节点的汇报口径偏差](../cases/entered-node-voice.md) | `confirmed` | user 直接进入任意 Station 时即为直接决定者，节点应直接依据 user 表达推进，而非沿向上层汇报的防御口径索要额外证明 |
 | [焦点滞留与重载重复唤醒](../cases/focus-drift-reload-replay.md) | `confirmed` | 前台放下旧题须允许清空焦点且不受后台回执改写，已送达待决项须持久记录送达状态以免会话重载时重复唤醒模型 |
 | [聚焦独占空标签页滞留](../cases/focused-retired-tab.md) | `confirmed` | 已收口的受管独占空标签页即使当前持有焦点也应关闭并将焦点切回 Firstmate，以消除已收口窗口滞留 |
