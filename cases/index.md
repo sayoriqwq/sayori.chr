@@ -35,5 +35,6 @@ validity: confirmed
 | [Storage Contract Mismatch](storage-contract-mismatch.md) | 单元测试替身全部通过但真实存储消费者因接口签名与挂载一致性差异失败的真实案例。核对三层完成度与边界验证时读 |
 | [Preservation Is Not Disposition](preservation-is-not-disposition.md) | 确认文件具有保留价值并指派保管人后便停止推进，导致历史材料滞留现用配置目录且已合入分支未撤除的真实案例。核对收口处置与工作树清退边界时读 |
 | [Test Output Outside Task](test-output-outside-task.md) | 离线验证探针因缺失路径字段在工作区根目录生成意外目录，清退时仅检查已登记工作树与任务目录而漏检的真实案例。核对工作树清退核查范围时读 |
+| [Unity Ratio Pre Filter](unity-ratio-pre-filter.md) | 在主模型每轮必醒的对话热路径串接无过滤倍率的前置分类模型，并用非生成接口强填生成契约导致误报与替身失真的真实案例。核对辅助模型漏斗准入与消息语义边界时读 |
 
 [Repository](../index.md)

@@ -1,28 +1,30 @@
 ---
 title: 消息
-description: 通用入站语义标注、人机效力权限边界、跨节点传话两槽保真信封以及向 user 提问的呈现规范。设计入站语义分析、跨节点传话、批准平衡或提问格式时读
-assertion: 入站自然语言表达经通用语义标注在原文之外分清 Intent 与 Validity.Form，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达
+description: 入站人机效力权限边界、自然语言批准核对、跨节点传话两槽保真信封以及向 user 提问的呈现规范。设计跨节点传话、批准边界核对或提问格式时读
+assertion: 入站表达按说话主体严格绑定效力权限，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达
 validity: confirmed
 ---
 # Message
 
 本页落实[意图](../theory/communication/intent.md)、[效力](../theory/primitive/validity.md)、[引领](../theory/communication/leadership.md)与跨会话通信中的消息保真规范
 
-## Annotation
+## Force
 
-所有进入会话的自然语言表达共享一套通用入站语义标注协议，用于在原文之外明确辨清语义与约束效力，既适用于 user 直发入站前的自动语义分析，也由跨节点传话直接沿用，不再要求人类手工逐行打标：
+进入会话的自然语言表达由在岗主模型结合完整对话上下文直接辨认 `Intent` 与 `Validity.Form`，不在每轮对话热路径串接一比一前置分类器，也不要求人类手工逐行打标：
 
-- **统一入站分析**：前置语义分析接收当前会话[焦点](../theory/primitive/focus.md)与入站表达，一次分析同时输出焦点偏离与更新建议，并逐点拆解每段诉求的 `Intent` 与 `Validity.Form`。`Intent` 区分 `Ask`、`Explore` 与 `Instruct`，其中 `Explore` 显式区分开放推敲与对抗反方 `Argue` 以抑制默认顺从偏差。`Validity.Form` 原样复用[效力的 Form](../theory/primitive/validity.md#form)七项定义
-- **人机效力分权**：说话主体与效力权限严格绑定。源自 user 本人直发或带原轮出处忠实转述的段落拥有全量七项 `Validity.Form`。agent 自身表达与总结仅允许标注 `Fact`、`Inference` 与 `Proposal` 三项，结构上禁止原发 `Direction`、`Preference`、`Decision` 与 `Approval` 四项判断类效力
-- **义务分离**：是否需要等待对方回应归属持久化待决义务，不混入通用消息标注
-- **批准的严宽平衡**：自然语言批准经语义分析识别而无须强迫人工点击确认按钮，同时由三条规则守住边界：
-  1. 只有源自 user 的表达或已登记批准指针具备产生或引用 `Approval` 的资格
-  2. `Approval` 必须携带从原文抽取出的具体外部动作对象与原文引句，抽不出明确动作对象的表达强制降级为 `Decision`，语义存疑时保守收紧
-  3. 涉及不可逆或共享面动作时，前置语义分析与主模型结合当前上下文与原文引句作静默双核复核，任一方存疑即停在草稿请示 user
+- **上下文直辨**：主模型在同一轮理解中逐项辨认诉求的 `Intent` 与[效力的 Form](../theory/primitive/validity.md#form)，其中 `Explore` 区分开放推敲与对抗反方 `Argue` 以抑制默认顺从偏差
+- **人机效力分权**：说话主体与效力权限严格绑定。源自 user 本人直发或带原轮出处忠实转述的段落拥有全量七项 `Validity.Form`。agent 自身表达与总结仅允许持有 `Fact`、`Inference` 与 `Proposal` 三项，结构上禁止原发 `Direction`、`Preference`、`Decision` 与 `Approval` 四项判断类效力
+- **义务分离**：是否需要等待对方回应归属持久化待决义务，不混入普通消息传递
+- **批准的严宽平衡**：自然语言批准由主模型对照上下文与原话直接核实而无须强迫人工点击确认按钮，同时由三条规则守住边界：
+  1. 只有源自 user 的明确表达或已登记批准指针具备产生或引用 `Approval` 的资格
+  2. `Approval` 必须在原文中具备明确的具体外部动作对象与作用范围，缺少具体动作对象的表达仅按 `Decision` 处理，语义存疑时保守收紧
+  3. 涉及不可逆或共享面动作时，执行前对照当前环境与 user 原话核对批准四要素，存疑即停在草稿请示 user
+
+> 例：在对话热路径前置串接离散分类器做入站标注与批准双核复核，因缺少对话上文且过滤倍率仅为一比一，在纯追问回滚方案时产生高置信误报，见[一比一前置分类中间层](../cases/unity-ratio-pre-filter.md)
 
 ## Provenance
 
-按[意图的 Attribution](../theory/communication/intent.md#attribution)，跨节点传话 `sy tell` 是通用的消息传递与标注动作，不改变职责归属也不默认创建待决项：
+按[意图的 Attribution](../theory/communication/intent.md#attribution)，跨节点传话 `sy tell` 是通用的消息传递动作，不改变职责归属也不默认创建待决项：
 
 - **两槽正交负载**：跨节点传话正文按来源物理分槽，即 agent 自身表达与必要的 user 原话转述及原轮入口分列，彻底隔离人机效力，严禁将 agent 推断与 user 原话混写
 - **结构化信箱与懒拉起**：在原生扩展宿主中，传话经本地结构化信箱投递并校验目标 Station 与会话身份，彻底免除文本封帧伪造风险。目标为进行中 Task 的已退出 Mate 时自动按保存会话后台懒拉起接信，封闭宿主降级映射终端容器空闲排队投递并诚实返回状态
