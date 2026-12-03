@@ -8,13 +8,15 @@ validity: confirmed
 
 ## Workspace
 
-Workspace 是单棵独立职责树的顶层隔离边界，同时界定三项独立作用域：
+Workspace 是 user 在某一工作域下的顶层工作位置与单棵独立职责树的隔离边界，同时界定三项独立作用域：
 
 - **唯一总入口**：每个 Workspace 拥有唯一的 Firstmate 与独立的职责树
 - **独立记录界**：事件存储、工作记录与状态视图限定在本 Workspace 之内，不与其他 Workspace 混用
 - **独立观察界**：环境观察与资源核查严格限定在本 Workspace 覆盖范围内
 
-Workspace 属于逻辑协作隔离边界，独立于具体版本仓库形态。Task 是 Workspace 内部承载 user 持续注意力的切片，两者分属不同层次
+Workspace 向外与跨工作区共享的全局规范层及个人本机全局层划界。个人通用配置、本机运维台账与不属于任何工作域的游离会话归于 Workspace 之外。即使协作与基座体系的源码在自举阶段作为某个 Workspace 内的项目推进，其对外生效的共享规范仍属全局层，与源码存放位置解耦
+
+Workspace 向内遵循[组织的 Hierarchy](../documentation/organization.md#hierarchy)，按所有权、可变性与生命周期分化为正交层次，以物理位置表达归属而不维护镜像台账。同一工作域下被建设的项目统一按项目族分层组织，与只读外部参照、跨任务持久沉淀、随任务生灭的瞬时工作面及运行态各自成层，避免不同性质的对象混居在同一层级。Task 是 Workspace 内部承载 user 持续注意力的切片，与项目族分属不同层次
 
 > 例：不同业务领域的工作区曾被误读为同一棵职责树的上下级，环境检查也曾跨区扫描共享仓库，分别见[隔离工作区误作单一职责树](../../cases/domains-as-one-tree.md)与[跨区工作树扫描淹没本区发现](../../cases/foreign-worktrees-noise.md)
 
