@@ -86,7 +86,7 @@ validity: confirmed
 | [Runtime](../runtime/index.md) | `confirmed` | 理论定义跨 runtime 恒成立的概念与主张，本目录定义 sayori 协作层的上游设计规范，sayori.run 严格按此落实。设计由 agent 提出候选，经 user 确认成为实现真源 |
 | [Logbook](../runtime/logbook.md) | `confirmed` | 持久事件日志保存可追溯的协作事实，易失运行态独立存于本地状态，文档承载合同、依据与非受控外债挂账，环境作为现状唯一真源。读写共享单一强类型正交代数契约，当前态写入实体状态表、沿革写入只追加流水，二者在同一事务内原子同写，记录、核对、批准与消息投递各自沿边界独立成立 |
 | [回路](../runtime/loop.md) | `confirmed` | 运行期 Drift 记在使用处工作区的事件存储，经理论或设计正式吸收的典范 Drift 脱敏沉淀进精选案例库供规则回溯。共享底座在独立分支验证并经 user 批准后统一切换，旧义务随新机制逐项退场 |
-| [消息](../runtime/message.md) | `confirmed` | 入站表达按说话主体严格绑定效力权限，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达 |
+| [消息](../runtime/message.md) | `confirmed` | 入站表达按说话主体严格绑定效力权限，user 拥有全量七项效力而 agent 仅限三项主张类效力。跨节点传话为受职责树关系约束的管理层动作，严禁 Sailor 发起与跨支指挥，以 agent 自身表达与必要 user 原话转述正交分槽并附机制盖章出处，底层沿宿主投递协议默认空闲排队送达 |
 | [Station](../runtime/station.md) | `confirmed` | 职责拓扑严格扁平至深度不超过二，每个 Task 对应唯一 Mate 且不设递归子 Mate。Firstmate 经 sayori open 或日常简写 sy、sy o 进入续接、经 --new 或 -n 显式换班接替即可恢复全部工作状态，焦点随立项与分叉自动锚定并由在岗会话按需校准，/branch 做纯上下文焦点分流并在拍板立项时原地入编 Mate |
 | [视图](../runtime/view.md) | `confirmed` | 职责树视图是唯一的零模型只读控制面，以 INL 注意力投影替代文件搬迁，日常仅呈现 Inbox 与 Now 两个视角。Inbox 以清零为目标集中待处理与异常提醒，Now 展示未撤除任务的进行中、已完成与暂缓状态，已撤除任务永久退出注意力 |
 | [唤醒](../runtime/wake.md) | `confirmed` | 凡是常驻面板静默刷新即可看见的变化一律零唤醒，仅在不唤醒就无法继续已挂起异步链时触发模型回合。待决义务、唤醒投递与后台长任务回调统一为可取消的持久化异步效应协议，默认极致少唤醒并支持偏好配置 |
@@ -125,6 +125,7 @@ validity: confirmed
 | [汇报失败后沉默交回](../cases/silent-report-failure.md) | `confirmed` | 汇报写入失败必须显式阻断交回并沿阻塞通道唤醒上层，避免节点声明完成后整条交回静默丢失 |
 | [单屏标签页布局偏差](../cases/single-screen-tab.md) | `confirmed` | 默认分屏把多个 agent 塞进同一视野会直接破坏 user 的单屏注意力边界，委派必须默认独占新标签页 |
 | [测试替身掩盖真实存储契约](../cases/storage-contract-mismatch.md) | `confirmed` | 两个测试替身各自通过只证明替身条件下的逻辑成立，必须沿真实消费者与真实接口契约取得使用验证证据 |
+| [传话泛化架空职责树与正交原语](../cases/tell-boundary-drift.md) | `confirmed` | 缺少职责树关系约束的全连通传话配合进展播报文案与逐条唤醒，会反转机制阻力梯度并纵容横切紧耦合协作，架空垂直切片与正交账本通道 |
 | [探针在工作目录留范围外写入](../cases/test-output-outside-task.md) | `confirmed` | 探针与测试脚本可能通过真实写盘路径在工作目录留下范围外产物，清退核查须覆盖实际执行目录与写入出口，而非仅查已登记工作树 |
 | [一比一前置分类中间层](../cases/unity-ratio-pre-filter.md) | `confirmed` | 前置小模型仅在空间上高倍率筛减上下文体积或时间上高倍率拦截静默轮询时才产生净增益，在主模型每轮必醒的一比一路径串接分类器只会叠加延迟、误报与契约补丁 |
 

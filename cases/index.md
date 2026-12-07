@@ -36,5 +36,6 @@ validity: confirmed
 | [Preservation Is Not Disposition](preservation-is-not-disposition.md) | 确认文件具有保留价值并指派保管人后便停止推进，导致历史材料滞留现用配置目录且已合入分支未撤除的真实案例。核对收口处置与工作树清退边界时读 |
 | [Test Output Outside Task](test-output-outside-task.md) | 离线验证探针因缺失路径字段在工作区根目录生成意外目录，清退时仅检查已登记工作树与任务目录而漏检的真实案例。核对工作树清退核查范围时读 |
 | [Unity Ratio Pre Filter](unity-ratio-pre-filter.md) | 在主模型每轮必醒的对话热路径串接无过滤倍率的前置分类模型，并用非生成接口强填生成契约导致误报与替身失真的真实案例。核对辅助模型漏斗准入与消息语义边界时读 |
+| [Tell Boundary Drift](tell-boundary-drift.md) | 跨节点传话从出处保真信封泛化为全员公共进度群聊并叠加逐条唤醒，导致横切耦合与成本失控的真实案例。核对传话关系边界、Sailor 上行通道锁定与分桶合批唤醒时读 |
 
 [Repository](../index.md)
